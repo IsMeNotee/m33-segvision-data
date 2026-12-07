@@ -44,7 +44,9 @@ Câu hỏi thực nghiệm chính là liệu mô hình fine-tune với bộ mask
 
 Tập đánh giá khóa giữ 998 ảnh BDD100K 10K Val và kiểm tra theo ID cùng SHA-256. Những run lịch sử dùng 798 ảnh đánh giá được đánh dấu là giao thức khác. Tập train/dev nội bộ được chia từ dữ liệu của nhóm, seed 33. Việc tách ID ảnh ghép khỏi dev chỉ kiểm được trùng trực tiếp. Nền hoặc donor vẫn có thể xuất hiện trong dev dưới ID của ảnh gốc. Vì vậy báo cáo đánh giá Val và điểm dev cần đi cùng kiểm định lineage tương ứng.
 
-Đã tái dựng split **930 train / 90 dev** của v5 từ mask đã import và config gốc. Cả 120 ảnh ghép đều có bản ghi lineage. Có **0 nền và 0 donor** trùng danh sách 90 dev trong log hiện có. Xem [90 ID dev](../reports/v5-eval998/dev_ids.txt) và [bảng đối chiếu 120 ảnh ghép](../reports/v5-eval998/train_dev_lineage.csv). Gói v6 hiện chưa có log nền/donor đầy đủ để làm lại phép kiểm tương tự.
+Đã tái dựng split **930 train / 90 dev** của v5 từ mask đã import và config gốc. Có **0 nền và 0 donor** của 120 ảnh ghép trùng danh sách 90 dev. [Bảng đối chiếu v5](../reports/v5-eval998/train_dev_lineage.csv)
+
+V6 tái tạo đủ **150/150 ảnh ghép** từ split 985 ảnh thật train và 110 ảnh dev. Mask trùng từng pixel, JPEG trùng SHA-256. Có **0 nền và 0 donor** trùng 110 dev ở seed 33. [Log tái tạo v6](../reports/data-methods/v6-copy-paste-lineage.json) · [Kỹ thuật ghép](DATA_METHODS.md)
 
 V6 đã dùng ảnh từ 10K Test của bộ phát hành BDD100K để bổ sung dữ liệu train. Lượt nghiệm thu này tiếp tục chấm trên 10K Val khóa. Nếu chuyển sang giao thức sử dụng 10K Test, người phụ trách đánh giá phải kiểm lại giao nhau.
 

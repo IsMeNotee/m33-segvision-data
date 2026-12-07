@@ -1,0 +1,94 @@
+{
+  "v5_rgb_input": {
+    "scanned": 7000,
+    "valid_1280x720": 6996,
+    "distinct_video_keys": 6096
+  },
+  "v5_real": {
+    "count": 900,
+    "distinct_video_keys": 900,
+    "lighting": {
+      "dusk": 167,
+      "day": 650,
+      "night": 83
+    },
+    "selection_reason": {
+      "rare_motorcycle": 230,
+      "target_rider": 55,
+      "adverse_night": 38,
+      "rare_bus": 67,
+      "domain_diverse": 25,
+      "target_bus": 45,
+      "rare_bicycle": 121,
+      "verified_train": 13,
+      "rare_rider": 143,
+      "target_motorcycle": 74,
+      "target_bicycle": 16,
+      "target_wall": 22,
+      "domain_night": 17,
+      "target_terrain": 7,
+      "domain_highway_winter": 7,
+      "target_truck": 17,
+      "verified_train_v5": 2,
+      "domain_dusk": 1
+    },
+    "mean_teacher_agreement_pct": 93.8,
+    "mean_mask_coverage_pct": 88.77
+  },
+  "v5_copy_paste": {
+    "composites": 120,
+    "paste_operations": 187,
+    "distinct_backgrounds": 102,
+    "distinct_donors": 133,
+    "primary_pools": {
+      "train": 40,
+      "rider_motorcycle": 24,
+      "rider_bicycle": 24,
+      "motorcycle": 16,
+      "bicycle": 16
+    },
+    "pastes_by_pool": {
+      "train": 40,
+      "rider_bicycle": 34,
+      "motorcycle": 28,
+      "traffic_light": 22,
+      "rider_motorcycle": 24,
+      "traffic_sign": 10,
+      "truck": 7,
+      "bus": 6,
+      "bicycle": 16
+    },
+    "scale_min": 0.81,
+    "scale_max": 1.18,
+    "angle_min": -5.4,
+    "angle_max": 5.6
+  },
+  "v6_copy_paste": {
+    "composites": 150,
+    "paste_operations": 215,
+    "distinct_backgrounds": 139,
+    "distinct_donors": 127,
+    "primary_pools": {
+      "train": 54,
+      "rider_motorcycle": 28,
+      "rider_bicycle": 28,
+      "motorcycle": 20,
+      "bicycle": 20
+    },
+    "pastes_by_pool": {
+      "train": 54,
+      "rider_motorcycle": 51,
+      "rider_bicycle": 41,
+      "bicycle": 26,
+      "truck": 18,
+      "motorcycle": 25
+    },
+    "scale_min": 0.78,
+    "scale_max": 1.18,
+    "angle_min": -3.5,
+    "angle_max": 3.5,
+    "mask_pixel_matches": 150,
+    "jpeg_sha256_matches": 150,
+    "dev_parent_id_overlap": 0
+  }
+}

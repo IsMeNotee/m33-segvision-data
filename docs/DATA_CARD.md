@@ -23,7 +23,7 @@ Mỗi mẫu gồm ảnh đường phố RGB và một mask phân đoạn ngữ n
 | Bổ sung lớp hiếm | Ghép cặp ảnh–mask, giữ nguyên ID lớp của vùng dán. V5 có log ảnh nền, ảnh cho vật thể, lớp, vị trí và scale. V6 có 150 mẫu ghép đã đóng gói. | [Nhật ký Copy-Paste v5](../reports/data_audit_v5/copypaste_v5_manifest.json) · [Bảng đếm 19 lớp](../reports/class_coverage.csv) |
 | Kiểm định hậu kỳ | So mask AI với nhãn chuẩn ở phần có cặp. Khóa tập 998 Val bằng ID, SHA-256 ảnh và SHA-256 mask. | [Tập Val khóa](../data/splits/bdd10k_val_locked.json) · [Script kiểm tra](../scripts/verify_data.py) |
 
-Mask do AI hỗ trợ gán nhãn. Phần rà soát bằng mắt được ghi nhận trong nhật ký nhóm. Các tệp bàn giao hiện lưu mask cuối, thống kê và log Copy-Paste v5. Mã chạy lại quy trình tạo pseudo-mask đời v5/v6 và nhật ký duyệt từng ảnh v6 chưa có trong gói.
+Mask do AI hỗ trợ gán nhãn. Phần rà soát bằng mắt được ghi nhận trong nhật ký nhóm. Repo lưu mask cuối qua release, metadata QA v5/v6 và log truy xuất ảnh ghép. V6 có [bằng chứng tái tạo 150/150 ảnh ghép](../reports/data-methods/v6-copy-paste-lineage.json) và [mã tạo vật thể ghép](../m33/v6_copy_paste.py). Các ngưỡng gán pseudo-mask và phần duyệt thủ công được mô tả theo mã và log lịch sử trong [tài liệu kỹ thuật](DATA_METHODS.md).
 
 ## Độ phủ đủ 19 lớp trong ZIP cuối
 

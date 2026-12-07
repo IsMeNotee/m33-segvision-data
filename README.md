@@ -11,13 +11,20 @@ Nhóm A-012 fine-tune mô hình phân đoạn ngữ nghĩa 19 lớp trên BDD100
 | Trùng với 998 Val theo ID hoặc SHA-256 | 0 | 0 |
 | mIoU 19 lớp trên 998 Val | **65,07%** đơn lượt · **65,97%** MS-TTA | Chờ huấn luyện |
 
-[Bảng đủ 19 lớp](#phân-bố-đủ-19-lớp) · [Hồ sơ duyệt dự án](docs/PROJECT_REPORT.md) · [Data card](docs/DATA_CARD.md) · [Kiểm định mask ghép cặp](docs/MASK_AUDIT.md) · [Nghiệm thu v6](docs/ACCEPTANCE.md) · [Tải dữ liệu bàn giao](../../releases/tag/v6.0.0)
+[Kỹ thuật tạo dữ liệu](docs/DATA_METHODS.md) · [Bảng đủ 19 lớp](#phân-bố-đủ-19-lớp) · [Kiểm định mask](docs/MASK_AUDIT.md) · [Hồ sơ duyệt](docs/PROJECT_REPORT.md) · [Tải dữ liệu](../../releases/tag/v6.0.0)
 
-## Dữ liệu đã thay đổi thế nào?
+## Pipeline dữ liệu
 
-1. **Pilot 100 ảnh** dùng để chạy thử quy trình fine-tune và tìm chỗ thiếu lớp. Bản v2 đạt 49,15% mIoU đơn lượt trên giao thức cũ gồm 798 ảnh đánh giá. Xem kết quả riêng theo từng giao thức.
-2. **V5** lọc 900 ảnh thật từ pool 7.000 ảnh 10K Train, dùng mask AI hỗ trợ gán nhãn và bổ sung 120 ảnh Smart Copy-Paste. Mỗi điểm ảnh giữ ID lớp chuẩn 0–18 hoặc nhãn bỏ qua 255 sau khi import. Lớp tàu `train` có mặt trong 29 ảnh thật và 44 ảnh ghép.
-3. **V6** giữ 869 ID từ v5 và cập nhật mask cho chúng. Bổ sung ảnh thật từ 10K Test và 100K Train, làm lại Copy-Paste để có 150 ảnh ghép. Tổng cộng tăng **225 cặp**.
+| Công đoạn | Kỹ thuật đã dùng | Bằng chứng |
+|:---|:---|:---|
+| **1. Quét và chọn ảnh** | Quét **7.000 ảnh** theo kích thước, độ nét Laplacian và vùng chói/tối. Lọc trùng theo khóa video, chọn tham lam theo lớp hiếm và điều kiện ánh sáng. | **6.096 khóa video** trong pool hợp lệ, giữ **900 ảnh thật v5** gồm 250 ảnh đêm/chạng vạng. [Log đo v5](reports/data-methods/v5-real-qa.csv) |
+| **2. Gán mask bằng hai mô hình** | Kết hợp Mask2Former được huấn luyện trên Cityscapes và Mapillary. Ánh xạ về 19 lớp, dùng suy luận ảnh lật ngang và gán `255` cho vùng chưa đủ tin cậy hoặc phần xe mang camera. | Đồng thuận trung bình **93,80%** ở v5. V6 chạy gán nhãn ở **832×1472**, xuất mask **1280×720**. [Cách gộp nhãn](docs/DATA_METHODS.md#2-gán-nhãn-ai-và-chuẩn-hóa-về-19-lớp) |
+| **3. Bù lớp hiếm bằng Copy-Paste** | Tách từng cụm vật thể, giữ người lái cùng xe, co giãn theo vị trí mặt đường, cân màu và làm mềm viền RGB. Cập nhật mask bằng cùng biến đổi hình học. | V5 có **120 ảnh ghép từ 187 lượt dán**. Đã tái tạo **150/150 ảnh và mask v6** khớp bản phát hành. [Mã ghép v6](m33/v6_copy_paste.py) · [Log ảnh nguồn](reports/data-methods/v6-copy-paste-lineage.json) |
+| **4. Kiểm định trước bàn giao** | Ghép ID và checksum ảnh–mask, khóa 998 ảnh Val, kiểm nhãn v5/v6 trên cùng 869 ảnh có GT và soi từng lớp. | Tìm được lỗi **tàu → xe buýt** ở v6 dù Pixel Accuracy tăng nhẹ. [Bảng và ảnh kiểm định](docs/MASK_AUDIT.md) |
+
+![Copy-Paste v6 qua bốn bước: ảnh nền, vùng người lái và xe đạp trên ảnh nguồn, cảnh sau ghép và mask cập nhật](reports/data-methods/v6-rider-bicycle-copypaste.jpg)
+
+**Mẫu v6 `aug_cp_084_eadfbd9d`.** Hai cột đầu cho thấy ảnh nền và vùng donor được chọn. Khung xanh ở cột ba đánh dấu vị trí dán. Cột cuối cho thấy nhãn người lái và xe đạp đã được cập nhật trong mask. [Xem thêm ảnh từng công đoạn](docs/DATA_METHODS.md)
 
 ## Nguồn ảnh
 
@@ -82,6 +89,6 @@ V5 chia 930 ảnh train và 90 ảnh dev nội bộ. Mức tăng đo được ph
 1. Clone repo. Tải ZIP mask v6 và `m33-supplemental-images.zip` ở [Release v6.0.0](../../releases/tag/v6.0.0).
 2. Chuẩn bị ảnh và nhãn chính thức ở `data/bdd100k/`. Giữ ZIP mask tại `data/student_masks/`. Giải nén gói ảnh bổ sung ở gốc repo.
 3. Dùng `python scripts/verify_data.py v6` để kiểm tra checksum, đủ 1.245 cặp và tập 998 Val. Sau đó chạy SegFormer-B5 theo [runbook v6](docs/TRAIN_V6.md).
-4. Dùng [bảng nghiệm thu](docs/ACCEPTANCE.md) để chốt lineage ảnh ghép, rà lại lớp tàu và so v5/v6 với cùng cấu hình. Lưu kết quả theo mẫu phiếu bàn giao ở cuối tài liệu.
+4. Dùng [bảng nghiệm thu](docs/ACCEPTANCE.md) để rà lại lớp tàu và so v5/v6 với cùng cấu hình. Lưu kết quả theo mẫu phiếu bàn giao ở cuối tài liệu.
 
 Nguồn dự án ban đầu là [repo M33 của Trường Giang](https://github.com/truonggiangbg00-ctrl/m33-semantic-segmentation). Ảnh và nhãn chuẩn thuộc [BDD100K của UC Berkeley](https://bdd-data.berkeley.edu/) và đi kèm [thông báo giấy phép BDD100K](docs/BDD100K-LICENSE.rst). Cấu trúc data card tham khảo [Hugging Face Dataset Cards](https://huggingface.co/docs/datasets/dataset_card).

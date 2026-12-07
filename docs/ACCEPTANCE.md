@@ -9,7 +9,7 @@ Phạm vi của bảng này là bàn giao thực nghiệm M33. Các mục cần 
 | Gói phát hành | ZIP tải về khớp SHA-256, có đúng 1.245 mask và đủ ảnh RGB | Đạt với gói phát hành | [Checksum](../data/RELEASE_SHA256SUMS.txt), [preflight](../scripts/verify_data.py) |
 | Không gian nhãn | Mask có màu hợp lệ, sau import giữ ID 0–18 và 255, có đủ 19 lớp | Đạt với ZIP v6 | [Data card](DATA_CARD.md), [bảng đếm lớp](../reports/class_coverage.csv) |
 | Tập đánh giá | Có 998 cặp hợp lệ, khớp fingerprint, trùng ID và SHA-256 với train/dev bằng 0 | Đạt với gói phát hành và BDD100K trên máy chuẩn bị | [Val lock](../data/splits/bdd10k_val_locked.json) |
-| Lineage ảnh ghép | Kiểm được nền và donor của từng ảnh ghép đối với split dev | Còn thiếu log đầy đủ cho v6 | [Rủi ro và hành động](#rủi-ro-và-hành-động) |
+| Lineage ảnh ghép | Kiểm được nền và donor của từng ảnh ghép đối với split dev | Đạt cho split seed 33. Đã tái tạo 150/150 cặp và xác nhận 0 ID nguồn trùng 110 dev | [Log replay v6](../reports/data-methods/v6-copy-paste-lineage.json) |
 | Nhãn cần rà | Ghi kết quả rà các lớp `train`, `truck` và `wall` kèm ID và ảnh | Còn mở | [Audit ghép cặp](MASK_AUDIT.md) |
 | Môi trường | Máy nhận có Python 3.11, Torch CUDA, BF16 và đủ VRAM cho profile chọn | Cần xác nhận trên máy train | [Runbook RTX 3060](TRAIN_V6.md) |
 
@@ -28,13 +28,13 @@ Chấm đơn lượt cho mọi run. Khi báo MS-TTA, báo song song với điể
 1. Hai run đối chứng có chung fingerprint Val và cấu hình so sánh. Ghi rõ pool ảnh, ảnh thật, ảnh ghép, train và dev từng run.
 2. Báo riêng chênh lệch mIoU 19 lớp, IoU của từng lớp, và biến động ở ban đêm theo số ảnh thực. Đọc cả mức tăng và các lớp tụt điểm. Nếu kết quả rất sát, chạy bổ sung một seed đã khai báo và lưu cả hai lần.
 3. Xem overlay tối thiểu ở những ca GT có tàu nhưng mask v6 bỏ qua và ở những ca xe tải bị gán thành xe con. Ghi quyết định kèm ID và lỗi cụ thể.
-4. Chỉ ghi v6 là bản mô hình đã nghiệm thu khi người duyệt có đủ kết quả để chọn giữa v5 và v6. Bản chạy thử với dev chưa xác minh lineage có thể dùng để kiểm kỹ thuật và thu log.
+4. Chỉ ghi v6 là bản mô hình đã nghiệm thu khi người duyệt có đủ kết quả để chọn giữa v5 và v6. Nếu đổi seed hoặc danh sách dev, chạy lại phép kiểm nguồn ảnh ghép trên split mới.
 
 ## Rủi ro và hành động
 
 | Rủi ro | Tác động | Hành động |
 |---|---|---|
-| ID riêng của ảnh ghép che mất liên hệ nền/donor | Dev có thể gần với dữ liệu train và làm sai lệch lựa chọn checkpoint | Log v5 xác nhận 0 nền/donor trùng 90 dev đã tái dựng. Với v6, khôi phục log nguồn hoặc tạo lại ảnh ghép sau khi khóa dev. Nếu chưa khôi phục được, thực hiện lượt đối chứng ảnh thật trước khi diễn giải tác động của Copy-Paste |
+| Đổi split sau khi đã ghép ảnh | Nền hoặc donor có thể xuất hiện trong dev với seed khác | Log v5 xác nhận 0 nền/donor trùng 90 dev. Replay v6 xác nhận 0 nền/donor trùng 110 dev ở seed 33. Kiểm tra lại nguồn nếu thay đổi split |
 | IoU lớp tàu giảm dù số ảnh chứa tàu tăng | Dữ liệu có mặt của lớp nhưng vị trí, quy ước nhãn hoặc nguồn ảnh có thể khác | Rà ảnh tàu thật, lưu overlay GT/AI, sửa theo quy ước thống nhất và báo số pixel/lớp |
 | Chênh protocol 798/998 và đổi backbone | Mức tăng có thể bị gán nhầm cho dữ liệu | Đối chiếu cùng 998 Val, cùng backbone, kèm cả đơn lượt và MS-TTA |
 | Thiếu checkpoint hoặc sai bản phát hành | Người nhận không thể chạy lại kết quả | Ghi commit, tag, hash tài sản, run ID và vị trí checkpoint trong phiếu bàn giao |
