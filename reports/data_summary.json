@@ -1,0 +1,22 @@
+{
+  "v5": {
+    "pairs": 1020,
+    "sources": {
+      "10k/train": 900,
+      "copy-paste": 120
+    },
+    "val_overlap_id": 0,
+    "val_overlap_sha256": 0
+  },
+  "v6": {
+    "pairs": 1245,
+    "sources": {
+      "10k/train": 869,
+      "100k/train": 15,
+      "10k/test": 211,
+      "copy-paste": 150
+    },
+    "val_overlap_id": 0,
+    "val_overlap_sha256": 0
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "study": "student-v5-sota-ensemble-full998",
+  "config": "ensemble_545M",
+  "val_mode": "full10k",
+  "input_size": [
+    512,
+    896
+  ],
+  "train_images": 930,
+  "dev_images": 90,
+  "eval_images": 998,
+  "leaked_removed": 0,
+  "eval_fingerprint": "c8adcbe0f759a70a6c1654da281d1bc193dfcdeb59e5223c77b4d8b46f8ad6cf",
+  "baseline_miou": 0.45143650066338187,
+  "pilot_student_miou": 0.650692470445784,
+  "pilot_student_tta_miou": 0.6597298469143947,
+  "student_vs_baseline_pp": 19.92559697824022,
+  "pilot_checkpoint": "checkpoints/studies/student-v5-sota-ensemble-full998/pilot_student/best",
+  "ensemble_members": [
+    {
+      "path": "checkpoints/studies/student-v5-segformer-b5-full998/pilot_student/best",
+      "arch": "SegFormer-B5 (85M)",
+      "weight": 0.5
+    },
+    {
+      "path": "checkpoints/studies/student-v5-dinov2-large-upernet-full998/pilot_student/best",
+      "arch": "DINOv2-Large UPerNet (339M)",
+      "weight": 0.25
+    },
+    {
+      "path": "checkpoints/studies/student-v5-convnext-base-upernet-full998/pilot_student/best",
+      "arch": "ConvNeXt-Base UPerNet (122M)",
+      "weight": 0.25
+    }
+  ]
+}

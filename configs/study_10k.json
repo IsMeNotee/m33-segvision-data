@@ -1,0 +1,43 @@
+{
+  "project": "M33 · Fine-tune Semantic Segmentation Model (BDD100K 10K)",
+  "model": {
+    "source": "nvidia/segformer-b0-finetuned-cityscapes-1024-1024",
+    "revision": "21b3847fae21ddee674abd31129307b6a1235bd9",
+    "input_size": [384, 672],
+    "device": "auto"
+  },
+  "data": {
+    "bdd10k_root": "data/bdd100k",
+    "tags_csv": "data/metadata/val10k_tags.csv",
+    "locked_val_split": "data/splits/bdd10k_val_locked.json",
+    "student_masks_dir": "data/student_masks",
+    "dev_fraction": 0.2,
+    "seed": 33,
+    "excluded_val_ids": [
+      "80a9e37d-e4548ac1",
+      "9342e334-33d167eb"
+    ]
+  },
+  "training": {
+    "epochs": 20,
+    "patience": 6,
+    "batch_size": 4,
+    "grad_accum_steps": 2,
+    "learning_rate": 4e-5,
+    "decode_head_lr_mult": 3.0,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "dice_weight": 0.25,
+    "ema_decay": 0.97,
+    "amp": true,
+    "num_workers": 2,
+    "augmentations": {
+      "horizontal_flip": true,
+      "scale_range": [0.85, 1.15],
+      "color_jitter": 0.2,
+      "night_darken_prob": 0.15,
+      "rain_glare_prob": 0.10
+    }
+  }
+}

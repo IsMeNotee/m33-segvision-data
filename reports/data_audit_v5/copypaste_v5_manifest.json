@@ -1,0 +1,5913 @@
+[
+  {
+    "id": "aug_cp_001_124bd265",
+    "bg_id": "124bd265-fe63b0c4",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "367f0c7b-f212efea",
+        "pos": [
+          314,
+          304,
+          488,
+          421
+        ],
+        "flip": false,
+        "scale": 1.1,
+        "angle": -3.9
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "12f54ec3-00000000",
+        "pos": [
+          20,
+          524,
+          80,
+          634
+        ],
+        "flip": false,
+        "scale": 1.09,
+        "angle": -3.4
+      }
+    ],
+    "final_px": [
+      150475,
+      20584,
+      10839,
+      0,
+      21736,
+      12189,
+      1953,
+      2038,
+      371462,
+      10782,
+      19764,
+      4756,
+      2379,
+      121843,
+      0,
+      16093,
+      12254,
+      0,
+      1726
+    ]
+  },
+  {
+    "id": "aug_cp_002_8b773dfc",
+    "bg_id": "8b773dfc-355ad21d",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "8dab29d7-184dd4bf",
+        "pos": [
+          761,
+          227,
+          943,
+          253
+        ],
+        "flip": false,
+        "scale": 0.87,
+        "angle": 3.6
+      }
+    ],
+    "final_px": [
+      105618,
+      11899,
+      81299,
+      3258,
+      130,
+      4615,
+      0,
+      1341,
+      147761,
+      1837,
+      490139,
+      0,
+      6110,
+      51450,
+      0,
+      0,
+      2974,
+      8657,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_003_bc082805",
+    "bg_id": "bc082805-7738f543",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "73bc6319-00000000",
+        "pos": [
+          39,
+          240,
+          272,
+          559
+        ],
+        "flip": false,
+        "scale": 1.15,
+        "angle": -1.1
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "5a815a91-ee140052",
+        "pos": [
+          481,
+          444,
+          512,
+          510
+        ],
+        "flip": false,
+        "scale": 1.15,
+        "angle": 1.0
+      }
+    ],
+    "final_px": [
+      190763,
+      26860,
+      357430,
+      0,
+      439,
+      2819,
+      2291,
+      2686,
+      62193,
+      0,
+      21254,
+      10239,
+      915,
+      11362,
+      0,
+      54,
+      41353,
+      1373,
+      2185
+    ]
+  },
+  {
+    "id": "aug_cp_004_104048db",
+    "bg_id": "104048db-00000000",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "022ec367-cb18e652",
+        "pos": [
+          0,
+          234,
+          464,
+          449
+        ],
+        "flip": false,
+        "scale": 1.05,
+        "angle": 0.0
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "42003990-e4ec2e7c",
+        "pos": [
+          771,
+          106,
+          799,
+          136
+        ],
+        "flip": false,
+        "scale": 0.83,
+        "angle": -4.4
+      }
+    ],
+    "final_px": [
+      241302,
+      73677,
+      262482,
+      0,
+      0,
+      30123,
+      5237,
+      1430,
+      106505,
+      12053,
+      63890,
+      4061,
+      0,
+      19953,
+      0,
+      0,
+      36313,
+      0,
+      3072
+    ]
+  },
+  {
+    "id": "aug_cp_005_6979cc3e",
+    "bg_id": "6979cc3e-8f52c728",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "022ec367-cb18e652",
+        "pos": [
+          852,
+          267,
+          1280,
+          466
+        ],
+        "flip": true,
+        "scale": 0.96,
+        "angle": 0.0
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "08ee35d5-d3b925b1",
+        "pos": [
+          823,
+          192,
+          839,
+          223
+        ],
+        "flip": true,
+        "scale": 0.84,
+        "angle": -3.2
+      }
+    ],
+    "final_px": [
+      272785,
+      25972,
+      59153,
+      89,
+      0,
+      11487,
+      1099,
+      5192,
+      122002,
+      10943,
+      130146,
+      0,
+      0,
+      41106,
+      0,
+      37544,
+      30948,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_006_711fd124",
+    "bg_id": "711fd124-da8dd292",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "0bcc752f-fd302777",
+        "pos": [
+          1110,
+          230,
+          1280,
+          491
+        ],
+        "flip": true,
+        "scale": 0.9,
+        "angle": 0.0
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "aadcb77e-0d49b493",
+        "pos": [
+          815,
+          268,
+          969,
+          634
+        ],
+        "flip": false,
+        "scale": 1.0,
+        "angle": 2.3
+      }
+    ],
+    "final_px": [
+      131287,
+      1495,
+      0,
+      0,
+      0,
+      1854,
+      0,
+      0,
+      418289,
+      114198,
+      128695,
+      0,
+      16355,
+      1328,
+      0,
+      50595,
+      37241,
+      0,
+      14427
+    ]
+  },
+  {
+    "id": "aug_cp_007_6f49dad6",
+    "bg_id": "6f49dad6-4640b6cd",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "c02ee64a-ec68fa8e",
+        "pos": [
+          880,
+          303,
+          1221,
+          394
+        ],
+        "flip": false,
+        "scale": 0.96,
+        "angle": -1.4
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "367f0c7b-f212efea",
+        "pos": [
+          576,
+          363,
+          755,
+          433
+        ],
+        "flip": false,
+        "scale": 0.93,
+        "angle": -3.5
+      }
+    ],
+    "final_px": [
+      173272,
+      82182,
+      1393,
+      0,
+      140,
+      5635,
+      0,
+      254,
+      258062,
+      67292,
+      168552,
+      0,
+      0,
+      3916,
+      56239,
+      0,
+      14629,
+      6808,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_008_a822c459",
+    "bg_id": "a822c459-20b67e7f",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "c02ee64a-ec68fa8e",
+        "pos": [
+          567,
+          303,
+          881,
+          401
+        ],
+        "flip": true,
+        "scale": 0.9,
+        "angle": -3.1
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "fdd1152e-39c77902",
+        "pos": [
+          801,
+          423,
+          827,
+          474
+        ],
+        "flip": false,
+        "scale": 0.86,
+        "angle": -1.4
+      }
+    ],
+    "final_px": [
+      154399,
+      22436,
+      229138,
+      0,
+      0,
+      13086,
+      1948,
+      3763,
+      0,
+      0,
+      26657,
+      14998,
+      1181,
+      15460,
+      0,
+      277137,
+      12817,
+      877,
+      315
+    ]
+  },
+  {
+    "id": "aug_cp_009_0c37f221",
+    "bg_id": "0c37f221-e2897443",
+    "lighting": "dusk",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "2982948f-d628f94b",
+        "pos": [
+          779,
+          166,
+          936,
+          252
+        ],
+        "flip": false,
+        "scale": 0.93,
+        "angle": 0.1
+      }
+    ],
+    "final_px": [
+      230918,
+      21217,
+      252029,
+      0,
+      0,
+      5981,
+      0,
+      344,
+      83521,
+      0,
+      91921,
+      3191,
+      3779,
+      29017,
+      0,
+      0,
+      3346,
+      0,
+      5153
+    ]
+  },
+  {
+    "id": "aug_cp_010_32b39457",
+    "bg_id": "32b39457-104be5d4",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "73bc6319-00000000",
+        "pos": [
+          717,
+          266,
+          918,
+          539
+        ],
+        "flip": false,
+        "scale": 0.99,
+        "angle": -3.1
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "6214e6aa-00000000",
+        "pos": [
+          360,
+          283,
+          378,
+          321
+        ],
+        "flip": false,
+        "scale": 0.81,
+        "angle": -2.2
+      }
+    ],
+    "final_px": [
+      87888,
+      24885,
+      114787,
+      0,
+      74851,
+      13821,
+      1044,
+      5001,
+      2120,
+      0,
+      150219,
+      2417,
+      3,
+      110426,
+      222210,
+      0,
+      31227,
+      353,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_011_3fca66e8",
+    "bg_id": "3fca66e8-aa9e0001",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "065a3868-00000000",
+        "pos": [
+          828,
+          36,
+          1280,
+          619
+        ],
+        "flip": true,
+        "scale": 1.01,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      108621,
+      349,
+      59361,
+      0,
+      0,
+      6871,
+      1297,
+      606,
+      58016,
+      0,
+      334409,
+      32,
+      4910,
+      169867,
+      0,
+      0,
+      173480,
+      0,
+      3614
+    ]
+  },
+  {
+    "id": "aug_cp_012_21575924",
+    "bg_id": "21575924-6dcb9f33",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "065a3868-00000000",
+        "pos": [
+          0,
+          8,
+          437,
+          571
+        ],
+        "flip": false,
+        "scale": 0.97,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      132157,
+      0,
+      38720,
+      0,
+      0,
+      5126,
+      0,
+      0,
+      2879,
+      0,
+      121437,
+      1861,
+      0,
+      7205,
+      0,
+      265421,
+      162510,
+      2,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_013_9e75b2a9",
+    "bg_id": "9e75b2a9-98437b5b",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "8904a163-a3da592f",
+        "pos": [
+          123,
+          504,
+          241,
+          561
+        ],
+        "flip": false,
+        "scale": 0.9,
+        "angle": -0.2
+      }
+    ],
+    "final_px": [
+      320819,
+      10516,
+      323437,
+      0,
+      1198,
+      9296,
+      4807,
+      3537,
+      5501,
+      0,
+      31954,
+      39111,
+      0,
+      17356,
+      2363,
+      5055,
+      2367,
+      3805,
+      3845
+    ]
+  },
+  {
+    "id": "aug_cp_014_1738c701",
+    "bg_id": "1738c701-e02d1082",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "73bc6319-00000000",
+        "pos": [
+          629,
+          244,
+          833,
+          522
+        ],
+        "flip": false,
+        "scale": 1.0,
+        "angle": -0.2
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "06a3cb02-3068fb8b",
+        "pos": [
+          43,
+          441,
+          75,
+          519
+        ],
+        "flip": true,
+        "scale": 0.89,
+        "angle": 1.8
+      }
+    ],
+    "final_px": [
+      236832,
+      12252,
+      276157,
+      0,
+      0,
+      7827,
+      1759,
+      2102,
+      98747,
+      0,
+      11950,
+      19069,
+      899,
+      5643,
+      13931,
+      0,
+      31438,
+      419,
+      1857
+    ]
+  },
+  {
+    "id": "aug_cp_015_2dac521f",
+    "bg_id": "2dac521f-a8f1f35a",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "8904a163-a3da592f",
+        "pos": [
+          320,
+          431,
+          451,
+          495
+        ],
+        "flip": false,
+        "scale": 1.0,
+        "angle": -0.2
+      }
+    ],
+    "final_px": [
+      170578,
+      81360,
+      257760,
+      1195,
+      0,
+      2082,
+      0,
+      2463,
+      150729,
+      0,
+      16383,
+      89361,
+      0,
+      24995,
+      701,
+      16212,
+      2966,
+      0,
+      2041
+    ]
+  },
+  {
+    "id": "aug_cp_016_48f50032",
+    "bg_id": "48f50032-36a3a911",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "02a41eee-00000000",
+        "pos": [
+          1165,
+          288,
+          1280,
+          480
+        ],
+        "flip": true,
+        "scale": 1.05,
+        "angle": 0.0
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "36d863a3-ca2d5f65",
+        "pos": [
+          772,
+          301,
+          833,
+          400
+        ],
+        "flip": false,
+        "scale": 1.07,
+        "angle": -1.3
+      }
+    ],
+    "final_px": [
+      304574,
+      65285,
+      276251,
+      20202,
+      7407,
+      17933,
+      1868,
+      16055,
+      58683,
+      0,
+      113455,
+      3715,
+      1814,
+      3274,
+      0,
+      0,
+      18442,
+      2056,
+      4439
+    ]
+  },
+  {
+    "id": "aug_cp_017_4c1d2408",
+    "bg_id": "4c1d2408-79034cda",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "73bc6319-00000000",
+        "pos": [
+          325,
+          208,
+          558,
+          526
+        ],
+        "flip": false,
+        "scale": 1.13,
+        "angle": 1.8
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "c7a23570-73d2078f",
+        "pos": [
+          81,
+          432,
+          122,
+          460
+        ],
+        "flip": true,
+        "scale": 0.86,
+        "angle": -2.1
+      }
+    ],
+    "final_px": [
+      139419,
+      3955,
+      85292,
+      0,
+      0,
+      4973,
+      0,
+      337,
+      208459,
+      0,
+      73566,
+      1631,
+      4449,
+      125577,
+      0,
+      0,
+      40299,
+      758,
+      1278
+    ]
+  },
+  {
+    "id": "aug_cp_018_7bc6abdd",
+    "bg_id": "7bc6abdd-b382dc00",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "022ec367-cb18e652",
+        "pos": [
+          0,
+          210,
+          434,
+          411
+        ],
+        "flip": false,
+        "scale": 0.98,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      228604,
+      6086,
+      219863,
+      0,
+      0,
+      8666,
+      4081,
+      6380,
+      35505,
+      0,
+      99819,
+      5770,
+      0,
+      126887,
+      0,
+      0,
+      31888,
+      0,
+      496
+    ]
+  },
+  {
+    "id": "aug_cp_019_53d7d2e9",
+    "bg_id": "53d7d2e9-8d1864d4",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "02a41eee-00000000",
+        "pos": [
+          0,
+          313,
+          101,
+          481
+        ],
+        "flip": false,
+        "scale": 0.92,
+        "angle": 0.0
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "5804d7bb-00000000",
+        "pos": [
+          580,
+          347,
+          668,
+          470
+        ],
+        "flip": false,
+        "scale": 0.83,
+        "angle": 0.9
+      }
+    ],
+    "final_px": [
+      99947,
+      68981,
+      355829,
+      0,
+      281,
+      9380,
+      2665,
+      11479,
+      46306,
+      0,
+      15054,
+      16237,
+      0,
+      84370,
+      1399,
+      0,
+      14350,
+      7640,
+      2349
+    ]
+  },
+  {
+    "id": "aug_cp_020_94b64a82",
+    "bg_id": "94b64a82-cde9d928",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "84cb906a-022677e1",
+        "pos": [
+          995,
+          366,
+          1280,
+          471
+        ],
+        "flip": true,
+        "scale": 1.02,
+        "angle": 0.0
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "4c1d2408-79034cda",
+        "pos": [
+          611,
+          344,
+          701,
+          515
+        ],
+        "flip": false,
+        "scale": 1.14,
+        "angle": -0.8
+      }
+    ],
+    "final_px": [
+      244772,
+      17516,
+      125066,
+      1034,
+      1621,
+      6539,
+      0,
+      2996,
+      157951,
+      37797,
+      49314,
+      0,
+      5758,
+      28322,
+      0,
+      0,
+      22237,
+      0,
+      2819
+    ]
+  },
+  {
+    "id": "aug_cp_021_04f67eea",
+    "bg_id": "04f67eea-00000000",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "84cb906a-022677e1",
+        "pos": [
+          0,
+          356,
+          296,
+          465
+        ],
+        "flip": false,
+        "scale": 1.06,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      303696,
+      4314,
+      21404,
+      0,
+      0,
+      6907,
+      1725,
+      1616,
+      127099,
+      2867,
+      410534,
+      0,
+      276,
+      16178,
+      0,
+      0,
+      24178,
+      0,
+      429
+    ]
+  },
+  {
+    "id": "aug_cp_022_6c0f4b52",
+    "bg_id": "6c0f4b52-fed90df4",
+    "lighting": "dusk",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "10b3a42a-00000000",
+        "pos": [
+          0,
+          132,
+          363,
+          634
+        ],
+        "flip": false,
+        "scale": 1.02,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      140087,
+      11842,
+      300433,
+      0,
+      0,
+      12167,
+      0,
+      10856,
+      98840,
+      0,
+      99311,
+      6,
+      0,
+      59174,
+      0,
+      0,
+      111941,
+      76836,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_023_c1f7cec6",
+    "bg_id": "c1f7cec6-549a06ac",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "c02ee64a-ec68fa8e",
+        "pos": [
+          889,
+          306,
+          1246,
+          401
+        ],
+        "flip": false,
+        "scale": 1.0,
+        "angle": -1.2
+      }
+    ],
+    "final_px": [
+      164648,
+      0,
+      172054,
+      0,
+      0,
+      11226,
+      0,
+      0,
+      65479,
+      39,
+      259823,
+      2255,
+      0,
+      205449,
+      373,
+      1140,
+      15918,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_024_6293d2da",
+    "bg_id": "6293d2da-161e4597",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "73bc6319-00000000",
+        "pos": [
+          432,
+          209,
+          659,
+          518
+        ],
+        "flip": false,
+        "scale": 1.11,
+        "angle": -0.5
+      }
+    ],
+    "final_px": [
+      104504,
+      25,
+      387911,
+      0,
+      0,
+      7363,
+      3382,
+      1246,
+      525,
+      0,
+      38876,
+      6757,
+      316,
+      295162,
+      11732,
+      4804,
+      38842,
+      0,
+      154
+    ]
+  },
+  {
+    "id": "aug_cp_025_490ba810",
+    "bg_id": "490ba810-f9e9d331",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "8dab29d7-184dd4bf",
+        "pos": [
+          145,
+          226,
+          358,
+          259
+        ],
+        "flip": true,
+        "scale": 1.03,
+        "angle": 2.7
+      }
+    ],
+    "final_px": [
+      296475,
+      78701,
+      130772,
+      325,
+      13591,
+      8659,
+      0,
+      865,
+      272395,
+      8791,
+      76218,
+      126,
+      0,
+      3064,
+      0,
+      0,
+      3913,
+      0,
+      518
+    ]
+  },
+  {
+    "id": "aug_cp_026_2656e02e",
+    "bg_id": "2656e02e-787c933d",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "73bc6319-00000000",
+        "pos": [
+          1021,
+          279,
+          1221,
+          553
+        ],
+        "flip": true,
+        "scale": 0.98,
+        "angle": -1.4
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "4dab8d2a-be9667d4",
+        "pos": [
+          671,
+          329,
+          742,
+          387
+        ],
+        "flip": false,
+        "scale": 0.97,
+        "angle": -1.2
+      }
+    ],
+    "final_px": [
+      231266,
+      107775,
+      4757,
+      66133,
+      39541,
+      3385,
+      0,
+      2278,
+      49238,
+      0,
+      250748,
+      28,
+      0,
+      6823,
+      0,
+      1811,
+      29975,
+      1664,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_027_08ee35d5",
+    "bg_id": "08ee35d5-d3b925b1",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "8904a163-a3da592f",
+        "pos": [
+          1100,
+          476,
+          1210,
+          526
+        ],
+        "flip": true,
+        "scale": 0.84,
+        "angle": 2.4
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "a4776c0b-2e8856a9",
+        "pos": [
+          101,
+          330,
+          125,
+          392
+        ],
+        "flip": false,
+        "scale": 0.81,
+        "angle": 4.1
+      }
+    ],
+    "final_px": [
+      294122,
+      16591,
+      208848,
+      0,
+      9844,
+      11191,
+      3391,
+      2157,
+      160679,
+      0,
+      64420,
+      12256,
+      118,
+      20031,
+      0,
+      0,
+      2131,
+      1123,
+      729
+    ]
+  },
+  {
+    "id": "aug_cp_028_1b082daa",
+    "bg_id": "1b082daa-98b669ec",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "32e89c7b-b2e4fae2",
+        "pos": [
+          1201,
+          211,
+          1280,
+          263
+        ],
+        "flip": false,
+        "scale": 0.96,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      364098,
+      3003,
+      339310,
+      0,
+      0,
+      5737,
+      138,
+      666,
+      714,
+      0,
+      5335,
+      28336,
+      1925,
+      110445,
+      2882,
+      51759,
+      3030,
+      3754,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_029_1b429a9e",
+    "bg_id": "1b429a9e-40f7d727",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "32e89c7b-b2e4fae2",
+        "pos": [
+          1210,
+          207,
+          1280,
+          252
+        ],
+        "flip": false,
+        "scale": 0.84,
+        "angle": 0.0
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "08cc3547-a9930000",
+        "pos": [
+          1218,
+          277,
+          1239,
+          327
+        ],
+        "flip": false,
+        "scale": 1.17,
+        "angle": 0.7
+      }
+    ],
+    "final_px": [
+      305833,
+      17519,
+      266400,
+      0,
+      0,
+      13817,
+      833,
+      2520,
+      26348,
+      0,
+      55829,
+      5512,
+      104,
+      20834,
+      0,
+      0,
+      2332,
+      492,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_030_03e50d4c",
+    "bg_id": "03e50d4c-c3a47fc3",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "73bc6319-00000000",
+        "pos": [
+          12,
+          232,
+          229,
+          526
+        ],
+        "flip": true,
+        "scale": 1.08,
+        "angle": 4.1
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "38fd0fe3-ef0726e9",
+        "pos": [
+          761,
+          150,
+          803,
+          202
+        ],
+        "flip": true,
+        "scale": 1.14,
+        "angle": -1.7
+      }
+    ],
+    "final_px": [
+      152780,
+      121420,
+      40373,
+      14373,
+      4064,
+      5273,
+      1141,
+      7548,
+      118739,
+      0,
+      193812,
+      26422,
+      0,
+      21103,
+      0,
+      0,
+      36447,
+      0,
+      8836
+    ]
+  },
+  {
+    "id": "aug_cp_031_16df479d",
+    "bg_id": "16df479d-67f503dd",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "8904a163-a3da592f",
+        "pos": [
+          1013,
+          495,
+          1141,
+          559
+        ],
+        "flip": false,
+        "scale": 0.98,
+        "angle": 1.0
+      }
+    ],
+    "final_px": [
+      164608,
+      1688,
+      318817,
+      0,
+      33781,
+      3051,
+      7,
+      319,
+      0,
+      3118,
+      82772,
+      8960,
+      0,
+      127864,
+      0,
+      2748,
+      2867,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_032_573ec7fa",
+    "bg_id": "573ec7fa-00000000",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "022ec367-cb18e652",
+        "pos": [
+          815,
+          237,
+          1280,
+          453
+        ],
+        "flip": true,
+        "scale": 1.05,
+        "angle": 0.0
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "6f19fd9d-d843ba19",
+        "pos": [
+          446,
+          436,
+          514,
+          509
+        ],
+        "flip": false,
+        "scale": 0.99,
+        "angle": 1.3
+      }
+    ],
+    "final_px": [
+      218657,
+      3899,
+      94952,
+      0,
+      0,
+      1551,
+      0,
+      1928,
+      224131,
+      0,
+      140754,
+      217,
+      1153,
+      156561,
+      0,
+      0,
+      36401,
+      272,
+      1428
+    ]
+  },
+  {
+    "id": "aug_cp_033_12f54ec3",
+    "bg_id": "12f54ec3-00000000",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "02a41eee-00000000",
+        "pos": [
+          1167,
+          293,
+          1280,
+          482
+        ],
+        "flip": true,
+        "scale": 1.03,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      8369,
+      7444,
+      2439,
+      1854,
+      0,
+      7389,
+      0,
+      2682,
+      391436,
+      14088,
+      333073,
+      13610,
+      2973,
+      110669,
+      0,
+      0,
+      17796,
+      0,
+      1464
+    ]
+  },
+  {
+    "id": "aug_cp_034_196d16dd",
+    "bg_id": "196d16dd-e26c2301",
+    "lighting": "dusk",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "2982948f-d628f94b",
+        "pos": [
+          103,
+          179,
+          246,
+          252
+        ],
+        "flip": true,
+        "scale": 0.83,
+        "angle": 2.1
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "4924ba96-fa0f0000",
+        "pos": [
+          663,
+          269,
+          694,
+          291
+        ],
+        "flip": false,
+        "scale": 1.02,
+        "angle": -0.6
+      }
+    ],
+    "final_px": [
+      229335,
+      7085,
+      299416,
+      0,
+      0,
+      8484,
+      6677,
+      2598,
+      29297,
+      0,
+      210611,
+      20593,
+      11295,
+      87262,
+      0,
+      0,
+      2425,
+      0,
+      3679
+    ]
+  },
+  {
+    "id": "aug_cp_035_b280c9c1",
+    "bg_id": "b280c9c1-a75d23e5",
+    "lighting": "night",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "25bd69fb-00000000",
+        "pos": [
+          534,
+          303,
+          698,
+          379
+        ],
+        "flip": false,
+        "scale": 0.86,
+        "angle": -3.7
+      }
+    ],
+    "final_px": [
+      247198,
+      19477,
+      100664,
+      265,
+      109832,
+      1029,
+      0,
+      324,
+      279719,
+      0,
+      615,
+      738,
+      0,
+      58082,
+      0,
+      0,
+      3305,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_036_b9443e30",
+    "bg_id": "b9443e30-c9275e4a",
+    "lighting": "dusk",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "10b3a42a-00000000",
+        "pos": [
+          0,
+          120,
+          372,
+          634
+        ],
+        "flip": false,
+        "scale": 1.04,
+        "angle": 0.0
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "0c37f221-e2897443",
+        "pos": [
+          442,
+          276,
+          574,
+          404
+        ],
+        "flip": false,
+        "scale": 0.94,
+        "angle": -1.8
+      }
+    ],
+    "final_px": [
+      178504,
+      30394,
+      208251,
+      845,
+      0,
+      11527,
+      2660,
+      7235,
+      98432,
+      0,
+      45133,
+      697,
+      4471,
+      42629,
+      0,
+      0,
+      117401,
+      0,
+      4544
+    ]
+  },
+  {
+    "id": "aug_cp_037_1e6b7328",
+    "bg_id": "1e6b7328-22180001",
+    "lighting": "night",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "25bd69fb-00000000",
+        "pos": [
+          1074,
+          321,
+          1235,
+          395
+        ],
+        "flip": false,
+        "scale": 0.84,
+        "angle": -3.6
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "3dd30c54-62570000",
+        "pos": [
+          318,
+          230,
+          341,
+          276
+        ],
+        "flip": true,
+        "scale": 1.07,
+        "angle": 3.1
+      }
+    ],
+    "final_px": [
+      299682,
+      12033,
+      230301,
+      0,
+      0,
+      16109,
+      2906,
+      1178,
+      175903,
+      0,
+      11641,
+      1159,
+      0,
+      26144,
+      0,
+      0,
+      3173,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "aug_cp_038_9e10ef26",
+    "bg_id": "9e10ef26-3ba7ffe7",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "32e89c7b-b2e4fae2",
+        "pos": [
+          1207,
+          266,
+          1280,
+          314
+        ],
+        "flip": false,
+        "scale": 0.89,
+        "angle": 0.0
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "33ac83ac-3f0d3a59",
+        "pos": [
+          694,
+          275,
+          731,
+          390
+        ],
+        "flip": false,
+        "scale": 1.11,
+        "angle": -2.5
+      }
+    ],
+    "final_px": [
+      277339,
+      15902,
+      208126,
+      606,
+      442,
+      7662,
+      1307,
+      4347,
+      115682,
+      0,
+      62824,
+      1738,
+      2350,
+      8915,
+      41444,
+      1608,
+      2612,
+      0,
+      2900
+    ]
+  },
+  {
+    "id": "aug_cp_039_6330d5d4",
+    "bg_id": "6330d5d4-00000000",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "84cb906a-022677e1",
+        "pos": [
+          1042,
+          379,
+          1280,
+          467
+        ],
+        "flip": true,
+        "scale": 0.85,
+        "angle": 0.0
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "532a6de2-00000000",
+        "pos": [
+          687,
+          38,
+          720,
+          133
+        ],
+        "flip": true,
+        "scale": 0.87,
+        "angle": 5.2
+      }
+    ],
+    "final_px": [
+      159324,
+      30093,
+      57462,
+      12723,
+      0,
+      1700,
+      2412,
+      54348,
+      153528,
+      53977,
+      100351,
+      430,
+      0,
+      188165,
+      0,
+      0,
+      15732,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_040_12f54ec3",
+    "bg_id": "12f54ec3-00000000",
+    "lighting": "day",
+    "primary_pool": "train",
+    "pastes": [
+      {
+        "pool": "train",
+        "donor_id": "73bc6319-00000000",
+        "pos": [
+          57,
+          239,
+          287,
+          552
+        ],
+        "flip": true,
+        "scale": 1.14,
+        "angle": 4.4
+      }
+    ],
+    "final_px": [
+      8369,
+      7444,
+      2439,
+      1854,
+      0,
+      3690,
+      0,
+      2350,
+      373658,
+      14088,
+      331633,
+      13610,
+      2973,
+      110669,
+      0,
+      0,
+      41047,
+      0,
+      1464
+    ]
+  },
+  {
+    "id": "aug_cp_041_a96d20b4",
+    "bg_id": "a96d20b4-9cf31240",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "1b082daa-98b669ec",
+        "pos": [
+          965,
+          475,
+          1090,
+          554
+        ],
+        "flip": true,
+        "scale": 0.81,
+        "angle": -0.8
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "ad84310e-1a2a0837",
+        "pos": [
+          301,
+          254,
+          335,
+          278
+        ],
+        "flip": false,
+        "scale": 0.95,
+        "angle": -0.7
+      }
+    ],
+    "final_px": [
+      244798,
+      89095,
+      42664,
+      514,
+      2847,
+      4478,
+      1201,
+      3329,
+      94730,
+      4441,
+      7038,
+      428,
+      1270,
+      147104,
+      100088,
+      0,
+      0,
+      2458,
+      161
+    ]
+  },
+  {
+    "id": "aug_cp_042_31f10ac7",
+    "bg_id": "31f10ac7-85045a41",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "1cf30ee5-293f7984",
+        "pos": [
+          145,
+          341,
+          264,
+          583
+        ],
+        "flip": false,
+        "scale": 0.92,
+        "angle": -2.1
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "127f8da7-4a206db8",
+        "pos": [
+          606,
+          152,
+          712,
+          179
+        ],
+        "flip": true,
+        "scale": 0.85,
+        "angle": -3.8
+      }
+    ],
+    "final_px": [
+      97068,
+      21573,
+      174638,
+      0,
+      0,
+      3655,
+      996,
+      4884,
+      259860,
+      1413,
+      83750,
+      1282,
+      10870,
+      124396,
+      0,
+      0,
+      0,
+      5786,
+      2538
+    ]
+  },
+  {
+    "id": "aug_cp_043_bd6c7aef",
+    "bg_id": "bd6c7aef-f3373443",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "57113651-5e5e43cc",
+        "pos": [
+          1029,
+          331,
+          1154,
+          547
+        ],
+        "flip": false,
+        "scale": 0.82,
+        "angle": 2.6
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "4c207ec3-f835c66a",
+        "pos": [
+          244,
+          285,
+          263,
+          319
+        ],
+        "flip": true,
+        "scale": 1.1,
+        "angle": -2.5
+      }
+    ],
+    "final_px": [
+      95255,
+      56239,
+      263616,
+      94,
+      0,
+      2765,
+      498,
+      3915,
+      101199,
+      0,
+      18631,
+      39029,
+      10517,
+      111770,
+      0,
+      0,
+      0,
+      7461,
+      3506
+    ]
+  },
+  {
+    "id": "aug_cp_044_4e8a3e02",
+    "bg_id": "4e8a3e02-00000000",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "6f19fd9d-d843ba19",
+        "pos": [
+          930,
+          432,
+          1013,
+          518
+        ],
+        "flip": true,
+        "scale": 0.95,
+        "angle": -3.3
+      },
+      {
+        "pool": "truck",
+        "donor_id": "5b4e78e2-a60fbfd8",
+        "pos": [
+          1089,
+          107,
+          1280,
+          634
+        ],
+        "flip": true,
+        "scale": 1.02,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      108420,
+      50095,
+      74598,
+      93,
+      23785,
+      24374,
+      7345,
+      1385,
+      68841,
+      0,
+      371302,
+      448,
+      1297,
+      107343,
+      74858,
+      81,
+      0,
+      1509,
+      2384
+    ]
+  },
+  {
+    "id": "aug_cp_045_43766d58",
+    "bg_id": "43766d58-3b85db97",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "955e0d15-eaf92849",
+        "pos": [
+          751,
+          258,
+          874,
+          478
+        ],
+        "flip": true,
+        "scale": 0.92,
+        "angle": 3.6
+      }
+    ],
+    "final_px": [
+      223036,
+      15505,
+      218194,
+      0,
+      0,
+      9418,
+      2326,
+      1912,
+      16722,
+      0,
+      106302,
+      214,
+      30038,
+      26321,
+      0,
+      1309,
+      335,
+      53406,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_046_c53221aa",
+    "bg_id": "c53221aa-4ef98335",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "0b9c3eb8-252e5876",
+        "pos": [
+          846,
+          452,
+          884,
+          529
+        ],
+        "flip": false,
+        "scale": 1.11,
+        "angle": 2.0
+      },
+      {
+        "pool": "truck",
+        "donor_id": "6cf8f827-361937cb",
+        "pos": [
+          499,
+          367,
+          649,
+          501
+        ],
+        "flip": false,
+        "scale": 1.09,
+        "angle": 0.3
+      }
+    ],
+    "final_px": [
+      154621,
+      75883,
+      44202,
+      5043,
+      8792,
+      8433,
+      0,
+      1898,
+      225969,
+      10125,
+      277752,
+      0,
+      1264,
+      0,
+      17075,
+      0,
+      0,
+      903,
+      96
+    ]
+  },
+  {
+    "id": "aug_cp_047_9e10ef26",
+    "bg_id": "9e10ef26-3ba7ffe7",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "25499e28-d7489463",
+        "pos": [
+          17,
+          416,
+          57,
+          496
+        ],
+        "flip": true,
+        "scale": 0.95,
+        "angle": 3.2
+      }
+    ],
+    "final_px": [
+      276069,
+      15902,
+      211784,
+      606,
+      442,
+      7662,
+      1307,
+      4347,
+      115682,
+      0,
+      62824,
+      1738,
+      1621,
+      9769,
+      41444,
+      1608,
+      0,
+      1322,
+      1675
+    ]
+  },
+  {
+    "id": "aug_cp_048_3e5ff538",
+    "bg_id": "3e5ff538-e45df608",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "2c3a3060-a7efa227",
+        "pos": [
+          204,
+          341,
+          302,
+          426
+        ],
+        "flip": false,
+        "scale": 0.9,
+        "angle": 0.1
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "6d6e4648-f12578e5",
+        "pos": [
+          895,
+          262,
+          920,
+          295
+        ],
+        "flip": true,
+        "scale": 1.15,
+        "angle": -0.6
+      }
+    ],
+    "final_px": [
+      130893,
+      72130,
+      203106,
+      2390,
+      28464,
+      1957,
+      0,
+      4064,
+      237501,
+      18106,
+      181,
+      703,
+      1812,
+      17709,
+      2562,
+      0,
+      0,
+      3184,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_049_20b041b8",
+    "bg_id": "20b041b8-f5ff8c5a",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "a4776c0b-2e8856a9",
+        "pos": [
+          295,
+          232,
+          356,
+          370
+        ],
+        "flip": true,
+        "scale": 1.11,
+        "angle": -3.1
+      }
+    ],
+    "final_px": [
+      255597,
+      1031,
+      30520,
+      54596,
+      0,
+      6644,
+      5506,
+      1272,
+      40,
+      7318,
+      288228,
+      0,
+      3718,
+      105610,
+      0,
+      0,
+      0,
+      2037,
+      804
+    ]
+  },
+  {
+    "id": "aug_cp_050_3aafde60",
+    "bg_id": "3aafde60-5ef67d7c",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "8626d42d-69c208a5",
+        "pos": [
+          341,
+          348,
+          430,
+          421
+        ],
+        "flip": false,
+        "scale": 0.91,
+        "angle": 0.1
+      }
+    ],
+    "final_px": [
+      165354,
+      36778,
+      189244,
+      0,
+      7971,
+      8874,
+      2232,
+      2653,
+      144016,
+      532,
+      37557,
+      7045,
+      704,
+      129584,
+      16585,
+      33603,
+      0,
+      3211,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_051_5f898e70",
+    "bg_id": "5f898e70-931d534c",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "631e93e3-d78bd8aa",
+        "pos": [
+          942,
+          388,
+          1017,
+          537
+        ],
+        "flip": false,
+        "scale": 0.87,
+        "angle": -2.6
+      }
+    ],
+    "final_px": [
+      318627,
+      10243,
+      35256,
+      1315,
+      611,
+      6010,
+      0,
+      1666,
+      227066,
+      15755,
+      164326,
+      5318,
+      2850,
+      36401,
+      0,
+      820,
+      0,
+      4494,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_052_4a396379",
+    "bg_id": "4a396379-085ba307",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "77fc2c16-b82f74a7",
+        "pos": [
+          417,
+          443,
+          498,
+          581
+        ],
+        "flip": true,
+        "scale": 1.05,
+        "angle": -4.0
+      }
+    ],
+    "final_px": [
+      183959,
+      83599,
+      128018,
+      0,
+      15982,
+      6939,
+      0,
+      3625,
+      302231,
+      23169,
+      27147,
+      379,
+      3950,
+      0,
+      34157,
+      0,
+      0,
+      2508,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_053_03e50d4c",
+    "bg_id": "03e50d4c-c3a47fc3",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "22d11e91-7f672b92",
+        "pos": [
+          470,
+          322,
+          501,
+          371
+        ],
+        "flip": false,
+        "scale": 0.82,
+        "angle": -1.6
+      }
+    ],
+    "final_px": [
+      162586,
+      123058,
+      40364,
+      14373,
+      4064,
+      5273,
+      0,
+      7548,
+      142801,
+      0,
+      194953,
+      26422,
+      431,
+      21103,
+      0,
+      0,
+      0,
+      519,
+      8836
+    ]
+  },
+  {
+    "id": "aug_cp_054_9dc5f0b3",
+    "bg_id": "9dc5f0b3-7c93d057",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "1cf30ee5-293f7984",
+        "pos": [
+          992,
+          322,
+          1093,
+          551
+        ],
+        "flip": true,
+        "scale": 0.87,
+        "angle": -4.0
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "09cdd188-4e98738e",
+        "pos": [
+          570,
+          180,
+          607,
+          240
+        ],
+        "flip": false,
+        "scale": 1.09,
+        "angle": -2.3
+      }
+    ],
+    "final_px": [
+      93254,
+      202760,
+      11011,
+      6764,
+      3088,
+      3294,
+      1888,
+      0,
+      370800,
+      13039,
+      43155,
+      33962,
+      9680,
+      11531,
+      1210,
+      6382,
+      0,
+      5152,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_055_0d7b89dd",
+    "bg_id": "0d7b89dd-a640a130",
+    "lighting": "dusk",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "85774b5c-8b5d8894",
+        "pos": [
+          336,
+          279,
+          436,
+          548
+        ],
+        "flip": false,
+        "scale": 1.18,
+        "angle": 0.1
+      }
+    ],
+    "final_px": [
+      168068,
+      0,
+      46274,
+      0,
+      0,
+      26079,
+      10540,
+      3039,
+      11750,
+      3997,
+      377880,
+      0,
+      10025,
+      249870,
+      0,
+      0,
+      0,
+      8643,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_056_a1140112",
+    "bg_id": "a1140112-51665c1e",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "38671001-e24bc5f8",
+        "pos": [
+          641,
+          403,
+          703,
+          534
+        ],
+        "flip": false,
+        "scale": 1.08,
+        "angle": -0.0
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "2c1d561d-00000000",
+        "pos": [
+          824,
+          246,
+          848,
+          302
+        ],
+        "flip": true,
+        "scale": 1.13,
+        "angle": 1.1
+      }
+    ],
+    "final_px": [
+      185818,
+      26980,
+      186666,
+      4818,
+      19364,
+      3725,
+      1153,
+      0,
+      154188,
+      3114,
+      164903,
+      0,
+      3236,
+      24640,
+      0,
+      0,
+      0,
+      545,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_057_70c1fd95",
+    "bg_id": "70c1fd95-902e1f4a",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "7a0ba545-3961a92c",
+        "pos": [
+          324,
+          276,
+          441,
+          365
+        ],
+        "flip": true,
+        "scale": 0.91,
+        "angle": 0.5
+      }
+    ],
+    "final_px": [
+      205299,
+      18886,
+      311026,
+      13507,
+      0,
+      5193,
+      1864,
+      6036,
+      56985,
+      122,
+      10122,
+      3783,
+      1866,
+      118087,
+      0,
+      327,
+      0,
+      3419,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_058_847131ac",
+    "bg_id": "847131ac-1d4d2047",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "2c3a3060-a7efa227",
+        "pos": [
+          150,
+          345,
+          251,
+          432
+        ],
+        "flip": false,
+        "scale": 0.92,
+        "angle": 1.5
+      }
+    ],
+    "final_px": [
+      275393,
+      16017,
+      133238,
+      768,
+      22710,
+      29350,
+      1953,
+      3027,
+      167489,
+      0,
+      21495,
+      20403,
+      1918,
+      30585,
+      0,
+      46,
+      0,
+      3301,
+      572
+    ]
+  },
+  {
+    "id": "aug_cp_059_2ec0b931",
+    "bg_id": "2ec0b931-cbad220e",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "fdd1152e-39c77902",
+        "pos": [
+          204,
+          415,
+          243,
+          506
+        ],
+        "flip": true,
+        "scale": 0.85,
+        "angle": -3.1
+      },
+      {
+        "pool": "truck",
+        "donor_id": "8d9a9d66-1c5d5f51",
+        "pos": [
+          217,
+          279,
+          400,
+          441
+        ],
+        "flip": true,
+        "scale": 1.06,
+        "angle": -2.8
+      }
+    ],
+    "final_px": [
+      168442,
+      107,
+      195535,
+      0,
+      88,
+      2821,
+      153,
+      1855,
+      179459,
+      0,
+      106381,
+      60,
+      1423,
+      172895,
+      25546,
+      0,
+      0,
+      823,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_060_135a9651",
+    "bg_id": "135a9651-1de05ea3",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "3b96773a-978c0b1d",
+        "pos": [
+          997,
+          521,
+          1073,
+          599
+        ],
+        "flip": true,
+        "scale": 1.01,
+        "angle": 0.3
+      }
+    ],
+    "final_px": [
+      266834,
+      17872,
+      161944,
+      28347,
+      27621,
+      8354,
+      228,
+      542,
+      197804,
+      0,
+      110423,
+      1291,
+      1868,
+      23077,
+      860,
+      0,
+      0,
+      1851,
+      126
+    ]
+  },
+  {
+    "id": "aug_cp_061_87e5b8c4",
+    "bg_id": "87e5b8c4-7abcf1c9",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "955e0d15-eaf92849",
+        "pos": [
+          589,
+          239,
+          726,
+          489
+        ],
+        "flip": true,
+        "scale": 1.04,
+        "angle": 1.6
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "076399f2-4c68835b",
+        "pos": [
+          192,
+          284,
+          321,
+          320
+        ],
+        "flip": false,
+        "scale": 1.05,
+        "angle": -4.7
+      }
+    ],
+    "final_px": [
+      196627,
+      40397,
+      365365,
+      0,
+      0,
+      17268,
+      7625,
+      30359,
+      79932,
+      0,
+      44248,
+      2838,
+      10240,
+      58604,
+      0,
+      0,
+      0,
+      8855,
+      1708
+    ]
+  },
+  {
+    "id": "aug_cp_062_bcd02ab4",
+    "bg_id": "bcd02ab4-440fd7e6",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "38671001-e24bc5f8",
+        "pos": [
+          700,
+          356,
+          766,
+          495
+        ],
+        "flip": false,
+        "scale": 1.15,
+        "angle": 0.1
+      }
+    ],
+    "final_px": [
+      219289,
+      1706,
+      368568,
+      0,
+      0,
+      4123,
+      2793,
+      3145,
+      25625,
+      0,
+      54470,
+      36,
+      3644,
+      218616,
+      1965,
+      8767,
+      0,
+      618,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_063_7352ed07",
+    "bg_id": "7352ed07-81fbce4c",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "381d0a50-01ecc550",
+        "pos": [
+          127,
+          376,
+          169,
+          471
+        ],
+        "flip": false,
+        "scale": 0.84,
+        "angle": -2.3
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "748d2fd2-08bcf093",
+        "pos": [
+          49,
+          203,
+          80,
+          241
+        ],
+        "flip": false,
+        "scale": 1.1,
+        "angle": -5.1
+      }
+    ],
+    "final_px": [
+      151183,
+      2552,
+      260125,
+      0,
+      187,
+      4634,
+      238,
+      1623,
+      12541,
+      0,
+      59348,
+      171,
+      985,
+      313448,
+      0,
+      0,
+      0,
+      1551,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_064_4bd20b4e",
+    "bg_id": "4bd20b4e-40856d74",
+    "lighting": "day",
+    "primary_pool": "rider_motorcycle",
+    "pastes": [
+      {
+        "pool": "rider_motorcycle",
+        "donor_id": "8626d42d-69c208a5",
+        "pos": [
+          219,
+          341,
+          311,
+          418
+        ],
+        "flip": false,
+        "scale": 0.94,
+        "angle": 1.5
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "c396e833-a3876e00",
+        "pos": [
+          876,
+          283,
+          923,
+          319
+        ],
+        "flip": false,
+        "scale": 1.06,
+        "angle": 3.0
+      }
+    ],
+    "final_px": [
+      162105,
+      33623,
+      192642,
+      0,
+      52053,
+      16725,
+      0,
+      1967,
+      144292,
+      13459,
+      137375,
+      0,
+      771,
+      80891,
+      377,
+      0,
+      0,
+      3488,
+      7684
+    ]
+  },
+  {
+    "id": "aug_cp_065_1a970cea",
+    "bg_id": "1a970cea-549d5821",
+    "lighting": "dusk",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "0d242d07-6298ac79",
+        "pos": [
+          187,
+          410,
+          223,
+          531
+        ],
+        "flip": true,
+        "scale": 1.1,
+        "angle": 0.3
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "27f635b5-0893ff34",
+        "pos": [
+          750,
+          60,
+          779,
+          125
+        ],
+        "flip": false,
+        "scale": 0.94,
+        "angle": 5.6
+      }
+    ],
+    "final_px": [
+      247739,
+      40024,
+      32734,
+      24273,
+      33797,
+      18265,
+      3305,
+      1594,
+      274210,
+      0,
+      1587,
+      20524,
+      2166,
+      12708,
+      13874,
+      0,
+      0,
+      0,
+      795
+    ]
+  },
+  {
+    "id": "aug_cp_066_734cfd60",
+    "bg_id": "734cfd60-5a113b86",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "1b296d94-e8224154",
+        "pos": [
+          347,
+          364,
+          382,
+          447
+        ],
+        "flip": false,
+        "scale": 0.95,
+        "angle": 0.9
+      }
+    ],
+    "final_px": [
+      222449,
+      71173,
+      290205,
+      0,
+      2492,
+      22981,
+      6639,
+      7688,
+      59437,
+      0,
+      120211,
+      21330,
+      729,
+      57316,
+      0,
+      31024,
+      0,
+      362,
+      1548
+    ]
+  },
+  {
+    "id": "aug_cp_067_0c37f221",
+    "bg_id": "0c37f221-e2897443",
+    "lighting": "dusk",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "4bb874f7-52e2043b",
+        "pos": [
+          146,
+          424,
+          177,
+          505
+        ],
+        "flip": true,
+        "scale": 0.84,
+        "angle": -3.6
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "c6b45cee-f5551819",
+        "pos": [
+          511,
+          270,
+          530,
+          291
+        ],
+        "flip": false,
+        "scale": 0.81,
+        "angle": 5.4
+      }
+    ],
+    "final_px": [
+      229181,
+      21217,
+      252518,
+      0,
+      0,
+      5981,
+      315,
+      344,
+      85752,
+      0,
+      91921,
+      3191,
+      5058,
+      29017,
+      0,
+      0,
+      311,
+      0,
+      5611
+    ]
+  },
+  {
+    "id": "aug_cp_068_2105fcd5",
+    "bg_id": "2105fcd5-412eacce",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "09cdd188-4e98738e",
+        "pos": [
+          1133,
+          77,
+          1252,
+          422
+        ],
+        "flip": true,
+        "scale": 1.08,
+        "angle": 1.0
+      },
+      {
+        "pool": "bus",
+        "donor_id": "8962cc60-ed6b6df8",
+        "pos": [
+          690,
+          266,
+          863,
+          430
+        ],
+        "flip": true,
+        "scale": 1.16,
+        "angle": 3.7
+      }
+    ],
+    "final_px": [
+      225219,
+      16116,
+      282022,
+      0,
+      0,
+      6494,
+      102,
+      2145,
+      25833,
+      97,
+      20750,
+      15,
+      13706,
+      85942,
+      3082,
+      22292,
+      0,
+      0,
+      11897
+    ]
+  },
+  {
+    "id": "aug_cp_069_1cf30ee5",
+    "bg_id": "1cf30ee5-293f7984",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "07b5af1c-5153aa63",
+        "pos": [
+          579,
+          540,
+          639,
+          634
+        ],
+        "flip": true,
+        "scale": 1.07,
+        "angle": -3.5
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "53d7d2e9-8d1864d4",
+        "pos": [
+          878,
+          255,
+          896,
+          287
+        ],
+        "flip": true,
+        "scale": 1.07,
+        "angle": -5.4
+      }
+    ],
+    "final_px": [
+      207602,
+      10034,
+      75317,
+      0,
+      266,
+      12226,
+      3142,
+      363,
+      52264,
+      0,
+      223465,
+      2720,
+      13573,
+      145074,
+      121839,
+      251,
+      0,
+      6813,
+      1841
+    ]
+  },
+  {
+    "id": "aug_cp_070_1738c701",
+    "bg_id": "1738c701-e02d1082",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "11c8017c-740c62cd",
+        "pos": [
+          140,
+          378,
+          172,
+          452
+        ],
+        "flip": false,
+        "scale": 0.99,
+        "angle": 2.9
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "02191150-46157fb0",
+        "pos": [
+          56,
+          290,
+          71,
+          314
+        ],
+        "flip": true,
+        "scale": 0.85,
+        "angle": -2.7
+      }
+    ],
+    "final_px": [
+      262390,
+      13189,
+      276610,
+      0,
+      0,
+      7827,
+      2056,
+      2102,
+      102777,
+      0,
+      11950,
+      19069,
+      1357,
+      5643,
+      14170,
+      0,
+      0,
+      419,
+      1301
+    ]
+  },
+  {
+    "id": "aug_cp_071_8dacce2d",
+    "bg_id": "8dacce2d-7310ed9a",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "4c091ad8-6ea5f0d1",
+        "pos": [
+          741,
+          292,
+          852,
+          527
+        ],
+        "flip": false,
+        "scale": 1.11,
+        "angle": -0.3
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "5319f6b5-27dd03d1",
+        "pos": [
+          1019,
+          113,
+          1048,
+          145
+        ],
+        "flip": true,
+        "scale": 0.91,
+        "angle": 1.0
+      }
+    ],
+    "final_px": [
+      165047,
+      67766,
+      62557,
+      0,
+      0,
+      4809,
+      965,
+      1133,
+      209485,
+      4818,
+      51335,
+      341,
+      9346,
+      90614,
+      0,
+      33784,
+      0,
+      0,
+      7609
+    ]
+  },
+  {
+    "id": "aug_cp_072_a3f4d9d8",
+    "bg_id": "a3f4d9d8-57f49c34",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "2d6c8b99-69b355b5",
+        "pos": [
+          93,
+          305,
+          165,
+          369
+        ],
+        "flip": false,
+        "scale": 1.02,
+        "angle": -3.6
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "48f50032-36a3a911",
+        "pos": [
+          228,
+          342,
+          307,
+          389
+        ],
+        "flip": false,
+        "scale": 1.11,
+        "angle": -3.7
+      }
+    ],
+    "final_px": [
+      222681,
+      104950,
+      235592,
+      0,
+      0,
+      12718,
+      0,
+      4237,
+      52225,
+      0,
+      60469,
+      1049,
+      786,
+      32520,
+      0,
+      1018,
+      0,
+      2509,
+      1499
+    ]
+  },
+  {
+    "id": "aug_cp_073_ad5aedbd",
+    "bg_id": "ad5aedbd-ccc40e44",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "2d6c8b99-69b355b5",
+        "pos": [
+          882,
+          309,
+          946,
+          365
+        ],
+        "flip": true,
+        "scale": 0.91,
+        "angle": 1.4
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "9dec6d97-ab2c968e",
+        "pos": [
+          1028,
+          368,
+          1222,
+          570
+        ],
+        "flip": false,
+        "scale": 1.1,
+        "angle": -3.2
+      }
+    ],
+    "final_px": [
+      196660,
+      57052,
+      34530,
+      0,
+      362,
+      18872,
+      302,
+      67238,
+      53013,
+      0,
+      150775,
+      56,
+      640,
+      89391,
+      50596,
+      3119,
+      0,
+      22599,
+      1238
+    ]
+  },
+  {
+    "id": "aug_cp_074_35d3598a",
+    "bg_id": "35d3598a-51acc3da",
+    "lighting": "dusk",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "689da8a1-cb2a6dc3",
+        "pos": [
+          450,
+          319,
+          596,
+          467
+        ],
+        "flip": true,
+        "scale": 1.04,
+        "angle": 0.5
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "0d7b89dd-a640a130",
+        "pos": [
+          1047,
+          229,
+          1069,
+          272
+        ],
+        "flip": false,
+        "scale": 1.01,
+        "angle": -1.1
+      }
+    ],
+    "final_px": [
+      167364,
+      100380,
+      361724,
+      0,
+      0,
+      3462,
+      832,
+      833,
+      0,
+      0,
+      26393,
+      10256,
+      6245,
+      70887,
+      0,
+      0,
+      0,
+      0,
+      10680
+    ]
+  },
+  {
+    "id": "aug_cp_075_20b041b8",
+    "bg_id": "20b041b8-f5ff8c5a",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "ad84310e-1a2a0837",
+        "pos": [
+          123,
+          334,
+          154,
+          392
+        ],
+        "flip": true,
+        "scale": 0.88,
+        "angle": -1.0
+      }
+    ],
+    "final_px": [
+      255961,
+      1031,
+      30520,
+      56354,
+      0,
+      6644,
+      5506,
+      1272,
+      40,
+      7333,
+      288228,
+      0,
+      1687,
+      107132,
+      0,
+      0,
+      0,
+      0,
+      1183
+    ]
+  },
+  {
+    "id": "aug_cp_076_328a2d8a",
+    "bg_id": "328a2d8a-a5066f61",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "20b041b8-f5ff8c5a",
+        "pos": [
+          627,
+          343,
+          698,
+          398
+        ],
+        "flip": false,
+        "scale": 1.11,
+        "angle": 0.4
+      }
+    ],
+    "final_px": [
+      78297,
+      16949,
+      3424,
+      0,
+      77126,
+      738,
+      1005,
+      0,
+      306706,
+      0,
+      3507,
+      0,
+      1461,
+      362,
+      250699,
+      0,
+      0,
+      19959,
+      997
+    ]
+  },
+  {
+    "id": "aug_cp_077_02ddd956",
+    "bg_id": "02ddd956-1bee234c",
+    "lighting": "dusk",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "353c68ef-d95e98bb",
+        "pos": [
+          681,
+          347,
+          712,
+          451
+        ],
+        "flip": false,
+        "scale": 1.14,
+        "angle": 0.1
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "9efebf4f-c9cb1819",
+        "pos": [
+          628,
+          524,
+          696,
+          594
+        ],
+        "flip": false,
+        "scale": 0.88,
+        "angle": -2.1
+      }
+    ],
+    "final_px": [
+      201506,
+      2419,
+      416466,
+      0,
+      0,
+      8298,
+      2332,
+      3345,
+      20195,
+      0,
+      35074,
+      4270,
+      982,
+      163253,
+      0,
+      0,
+      0,
+      2473,
+      4377
+    ]
+  },
+  {
+    "id": "aug_cp_078_2efa64b8",
+    "bg_id": "2efa64b8-e7fc3b66",
+    "lighting": "dusk",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "0d242d07-6298ac79",
+        "pos": [
+          385,
+          399,
+          424,
+          525
+        ],
+        "flip": false,
+        "scale": 1.14,
+        "angle": -1.8
+      },
+      {
+        "pool": "bus",
+        "donor_id": "553dcf98-00000000",
+        "pos": [
+          976,
+          443,
+          1124,
+          562
+        ],
+        "flip": true,
+        "scale": 1.11,
+        "angle": -4.2
+      }
+    ],
+    "final_px": [
+      179012,
+      27577,
+      167977,
+      139,
+      0,
+      11011,
+      494,
+      477,
+      230877,
+      0,
+      42109,
+      1635,
+      2408,
+      43578,
+      0,
+      10568,
+      0,
+      0,
+      854
+    ]
+  },
+  {
+    "id": "aug_cp_079_20cfa949",
+    "bg_id": "20cfa949-e3ddf103",
+    "lighting": "dusk",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "bb7792f1-e7ef3677",
+        "pos": [
+          671,
+          307,
+          728,
+          445
+        ],
+        "flip": true,
+        "scale": 1.04,
+        "angle": -0.6
+      }
+    ],
+    "final_px": [
+      211956,
+      51055,
+      164939,
+      0,
+      726,
+      20285,
+      0,
+      2968,
+      223778,
+      0,
+      109358,
+      0,
+      2399,
+      61855,
+      141,
+      0,
+      0,
+      212,
+      2949
+    ]
+  },
+  {
+    "id": "aug_cp_080_847131ac",
+    "bg_id": "847131ac-1d4d2047",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "11c8017c-740c62cd",
+        "pos": [
+          1166,
+          426,
+          1198,
+          494
+        ],
+        "flip": true,
+        "scale": 0.92,
+        "angle": 3.6
+      },
+      {
+        "pool": "bus",
+        "donor_id": "c8e01103-9ff8595d",
+        "pos": [
+          1179,
+          216,
+          1280,
+          398
+        ],
+        "flip": true,
+        "scale": 0.85,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      276272,
+      16017,
+      130078,
+      768,
+      13351,
+      28150,
+      1953,
+      3027,
+      167342,
+      0,
+      21495,
+      20403,
+      1103,
+      30665,
+      0,
+      16754,
+      0,
+      0,
+      928
+    ]
+  },
+  {
+    "id": "aug_cp_081_4a396379",
+    "bg_id": "4a396379-085ba307",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "2b7ddd2e-ef0685f7",
+        "pos": [
+          535,
+          378,
+          565,
+          448
+        ],
+        "flip": true,
+        "scale": 0.83,
+        "angle": -3.1
+      }
+    ],
+    "final_px": [
+      188903,
+      83599,
+      128018,
+      0,
+      15982,
+      6939,
+      0,
+      3625,
+      302231,
+      23169,
+      27147,
+      379,
+      943,
+      0,
+      34157,
+      0,
+      0,
+      0,
+      571
+    ]
+  },
+  {
+    "id": "aug_cp_082_0de6314f",
+    "bg_id": "0de6314f-75a8269d",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "60a578a9-2721826d",
+        "pos": [
+          355,
+          436,
+          377,
+          493
+        ],
+        "flip": false,
+        "scale": 0.86,
+        "angle": -1.2
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "2c3a3060-a7efa227",
+        "pos": [
+          1015,
+          357,
+          1093,
+          432
+        ],
+        "flip": true,
+        "scale": 1.14,
+        "angle": -0.9
+      }
+    ],
+    "final_px": [
+      233052,
+      13793,
+      54280,
+      0,
+      0,
+      6172,
+      563,
+      21639,
+      93405,
+      112793,
+      360350,
+      0,
+      656,
+      18823,
+      0,
+      0,
+      0,
+      3236,
+      224
+    ]
+  },
+  {
+    "id": "aug_cp_083_44c8ef75",
+    "bg_id": "44c8ef75-37dd9bc2",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "57f16312-548b16c6",
+        "pos": [
+          542,
+          350,
+          573,
+          425
+        ],
+        "flip": false,
+        "scale": 1.18,
+        "angle": 3.5
+      }
+    ],
+    "final_px": [
+      251745,
+      13453,
+      231796,
+      0,
+      0,
+      8105,
+      490,
+      316,
+      26199,
+      0,
+      203758,
+      14777,
+      815,
+      74347,
+      17534,
+      430,
+      0,
+      5341,
+      733
+    ]
+  },
+  {
+    "id": "aug_cp_084_22d11e91",
+    "bg_id": "22d11e91-7f672b92",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "79703062-77aedb97",
+        "pos": [
+          93,
+          241,
+          224,
+          602
+        ],
+        "flip": false,
+        "scale": 0.93,
+        "angle": -1.2
+      }
+    ],
+    "final_px": [
+      230666,
+      26335,
+      149510,
+      0,
+      0,
+      8702,
+      598,
+      2140,
+      150361,
+      12115,
+      106842,
+      2822,
+      13044,
+      41575,
+      962,
+      0,
+      0,
+      785,
+      16917
+    ]
+  },
+  {
+    "id": "aug_cp_085_99fda8cc",
+    "bg_id": "99fda8cc-46cabc17",
+    "lighting": "dusk",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "689da8a1-cb2a6dc3",
+        "pos": [
+          831,
+          317,
+          976,
+          464
+        ],
+        "flip": false,
+        "scale": 1.04,
+        "angle": -2.8
+      },
+      {
+        "pool": "bus",
+        "donor_id": "9c41986f-a196bc12",
+        "pos": [
+          980,
+          236,
+          1280,
+          473
+        ],
+        "flip": true,
+        "scale": 0.9,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      331080,
+      17810,
+      189999,
+      1397,
+      124,
+      11526,
+      2232,
+      1733,
+      233455,
+      0,
+      31280,
+      3316,
+      6164,
+      12548,
+      0,
+      48216,
+      0,
+      36,
+      8040
+    ]
+  },
+  {
+    "id": "aug_cp_086_5c662be9",
+    "bg_id": "5c662be9-442b30ef",
+    "lighting": "night",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "1a924553-ed3a50a7",
+        "pos": [
+          308,
+          296,
+          360,
+          442
+        ],
+        "flip": false,
+        "scale": 0.82,
+        "angle": 3.0
+      }
+    ],
+    "final_px": [
+      337290,
+      5525,
+      410965,
+      0,
+      0,
+      7666,
+      54,
+      1511,
+      3371,
+      0,
+      34867,
+      381,
+      3897,
+      55450,
+      0,
+      0,
+      0,
+      0,
+      1453
+    ]
+  },
+  {
+    "id": "aug_cp_087_353c68ef",
+    "bg_id": "353c68ef-d95e98bb",
+    "lighting": "dusk",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "adc39ec7-311a741a",
+        "pos": [
+          512,
+          464,
+          546,
+          534
+        ],
+        "flip": true,
+        "scale": 0.96,
+        "angle": 1.2
+      },
+      {
+        "pool": "motorcycle",
+        "donor_id": "3e5c9400-4bf667a9",
+        "pos": [
+          438,
+          398,
+          464,
+          444
+        ],
+        "flip": false,
+        "scale": 0.93,
+        "angle": 2.0
+      }
+    ],
+    "final_px": [
+      227073,
+      53579,
+      208398,
+      0,
+      1764,
+      22292,
+      392,
+      2705,
+      165492,
+      0,
+      72465,
+      5547,
+      19110,
+      2348,
+      9357,
+      6120,
+      0,
+      883,
+      16531
+    ]
+  },
+  {
+    "id": "aug_cp_088_31b7487a",
+    "bg_id": "31b7487a-a01d6351",
+    "lighting": "day",
+    "primary_pool": "rider_bicycle",
+    "pastes": [
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "219b6f67-0c151840",
+        "pos": [
+          372,
+          366,
+          407,
+          457
+        ],
+        "flip": false,
+        "scale": 1.16,
+        "angle": -3.0
+      }
+    ],
+    "final_px": [
+      380202,
+      20412,
+      152453,
+      159,
+      11162,
+      25860,
+      0,
+      0,
+      38192,
+      711,
+      153620,
+      0,
+      1564,
+      134025,
+      0,
+      0,
+      0,
+      0,
+      2315
+    ]
+  },
+  {
+    "id": "aug_cp_089_79b449ab",
+    "bg_id": "79b449ab-2af68ac0",
+    "lighting": "dusk",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "17d21997-6f076249",
+        "pos": [
+          341,
+          429,
+          404,
+          497
+        ],
+        "flip": true,
+        "scale": 1.04,
+        "angle": 4.0
+      }
+    ],
+    "final_px": [
+      160744,
+      66366,
+      375544,
+      577,
+      166,
+      2752,
+      0,
+      9709,
+      135801,
+      0,
+      85902,
+      22254,
+      0,
+      20611,
+      9955,
+      1289,
+      0,
+      2753,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_090_786b3729",
+    "bg_id": "786b3729-acc83d6f",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "0ec4e1d8-36ec61fc",
+        "pos": [
+          678,
+          497,
+          716,
+          542
+        ],
+        "flip": false,
+        "scale": 0.96,
+        "angle": 1.2
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "1474dcee-00000000",
+        "pos": [
+          525,
+          274,
+          557,
+          330
+        ],
+        "flip": false,
+        "scale": 0.85,
+        "angle": 3.0
+      }
+    ],
+    "final_px": [
+      175056,
+      8471,
+      144575,
+      0,
+      0,
+      138,
+      0,
+      1087,
+      43099,
+      0,
+      37805,
+      73,
+      0,
+      148307,
+      15868,
+      156334,
+      0,
+      972,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_091_317a1020",
+    "bg_id": "317a1020-b46b158b",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "8b773dfc-355ad21d",
+        "pos": [
+          954,
+          499,
+          1111,
+          630
+        ],
+        "flip": false,
+        "scale": 1.15,
+        "angle": 2.5
+      }
+    ],
+    "final_px": [
+      263679,
+      13218,
+      352109,
+      1370,
+      9836,
+      8354,
+      2233,
+      714,
+      29304,
+      0,
+      0,
+      19208,
+      6063,
+      46732,
+      26067,
+      20986,
+      0,
+      11260,
+      8967
+    ]
+  },
+  {
+    "id": "aug_cp_092_3516379e",
+    "bg_id": "3516379e-43f6a6ba",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "0ec4e1d8-36ec61fc",
+        "pos": [
+          581,
+          444,
+          617,
+          487
+        ],
+        "flip": false,
+        "scale": 0.91,
+        "angle": 0.2
+      }
+    ],
+    "final_px": [
+      272151,
+      20152,
+      318013,
+      471,
+      8174,
+      6885,
+      38,
+      532,
+      75130,
+      1539,
+      115814,
+      374,
+      0,
+      86167,
+      0,
+      0,
+      0,
+      875,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_093_3e5ff538",
+    "bg_id": "3e5ff538-e45df608",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "99bdc1d6-ca80339b",
+        "pos": [
+          442,
+          366,
+          519,
+          428
+        ],
+        "flip": false,
+        "scale": 0.89,
+        "angle": -2.1
+      }
+    ],
+    "final_px": [
+      129939,
+      72616,
+      207522,
+      2390,
+      28464,
+      1957,
+      0,
+      3406,
+      238159,
+      18106,
+      181,
+      703,
+      0,
+      15589,
+      2562,
+      0,
+      0,
+      3168,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_094_7a8fca25",
+    "bg_id": "7a8fca25-555ddda8",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "1b082daa-98b669ec",
+        "pos": [
+          24,
+          470,
+          161,
+          584
+        ],
+        "flip": true,
+        "scale": 1.17,
+        "angle": -2.7
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "59e17848-fabeccf1",
+        "pos": [
+          87,
+          245,
+          161,
+          269
+        ],
+        "flip": false,
+        "scale": 0.94,
+        "angle": 1.3
+      }
+    ],
+    "final_px": [
+      180029,
+      2319,
+      192589,
+      0,
+      0,
+      191,
+      0,
+      2331,
+      0,
+      0,
+      0,
+      4195,
+      0,
+      44786,
+      236003,
+      179140,
+      0,
+      5083,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_095_32cf0c44",
+    "bg_id": "32cf0c44-faf48809",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "57113651-5e5e43cc",
+        "pos": [
+          125,
+          420,
+          255,
+          574
+        ],
+        "flip": false,
+        "scale": 0.92,
+        "angle": -2.3
+      },
+      {
+        "pool": "truck",
+        "donor_id": "1e4d88d8-a76c34f1",
+        "pos": [
+          0,
+          507,
+          55,
+          619
+        ],
+        "flip": true,
+        "scale": 0.85,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      93846,
+      17458,
+      35626,
+      1448,
+      46598,
+      6155,
+      1385,
+      8383,
+      362772,
+      0,
+      120798,
+      0,
+      0,
+      162136,
+      4754,
+      0,
+      0,
+      9460,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_096_11607bb9",
+    "bg_id": "11607bb9-8473151e",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "8962cc60-ed6b6df8",
+        "pos": [
+          1110,
+          351,
+          1203,
+          455
+        ],
+        "flip": true,
+        "scale": 1.07,
+        "angle": -4.4
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "23b2a741-cee8edea",
+        "pos": [
+          686,
+          278,
+          710,
+          326
+        ],
+        "flip": true,
+        "scale": 0.95,
+        "angle": 3.0
+      }
+    ],
+    "final_px": [
+      273191,
+      51643,
+      66999,
+      7733,
+      210,
+      19914,
+      29,
+      3850,
+      103448,
+      18848,
+      324901,
+      5639,
+      0,
+      9405,
+      0,
+      0,
+      0,
+      5342,
+      141
+    ]
+  },
+  {
+    "id": "aug_cp_097_1a4838a7",
+    "bg_id": "1a4838a7-4dc50c65",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "04076a65-55eb3af2",
+        "pos": [
+          992,
+          320,
+          1019,
+          374
+        ],
+        "flip": true,
+        "scale": 1.06,
+        "angle": -3.3
+      },
+      {
+        "pool": "truck",
+        "donor_id": "a5c343a3-f1b89fcb",
+        "pos": [
+          1113,
+          278,
+          1220,
+          380
+        ],
+        "flip": false,
+        "scale": 1.16,
+        "angle": 2.2
+      }
+    ],
+    "final_px": [
+      246657,
+      58975,
+      67723,
+      854,
+      0,
+      24954,
+      11830,
+      1914,
+      54976,
+      5996,
+      317352,
+      7349,
+      0,
+      71879,
+      7962,
+      0,
+      0,
+      1070,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_098_8289fae6",
+    "bg_id": "8289fae6-8b576293",
+    "lighting": "dusk",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "5db5eb44-eee6a826",
+        "pos": [
+          284,
+          400,
+          306,
+          463
+        ],
+        "flip": false,
+        "scale": 0.91,
+        "angle": -2.4
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "196d16dd-e26c2301",
+        "pos": [
+          67,
+          349,
+          172,
+          634
+        ],
+        "flip": false,
+        "scale": 1.09,
+        "angle": -3.2
+      }
+    ],
+    "final_px": [
+      244689,
+      21966,
+      226531,
+      32026,
+      0,
+      1656,
+      71,
+      1012,
+      272932,
+      335,
+      26024,
+      0,
+      14025,
+      5667,
+      0,
+      0,
+      0,
+      1340,
+      4415
+    ]
+  },
+  {
+    "id": "aug_cp_099_33ddc4d0",
+    "bg_id": "33ddc4d0-96b81328",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "1c7445e8-fa9ca0e7",
+        "pos": [
+          212,
+          523,
+          282,
+          583
+        ],
+        "flip": true,
+        "scale": 1.0,
+        "angle": -2.7
+      }
+    ],
+    "final_px": [
+      127011,
+      639,
+      114527,
+      0,
+      1388,
+      2036,
+      323,
+      546,
+      106704,
+      0,
+      87296,
+      57,
+      0,
+      97313,
+      289084,
+      0,
+      0,
+      2026,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_100_bc082805",
+    "bg_id": "bc082805-7738f543",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "631e93e3-d78bd8aa",
+        "pos": [
+          1156,
+          410,
+          1228,
+          506
+        ],
+        "flip": true,
+        "scale": 0.84,
+        "angle": -2.6
+      }
+    ],
+    "final_px": [
+      201685,
+      36247,
+      375629,
+      0,
+      439,
+      2819,
+      2291,
+      2686,
+      62193,
+      0,
+      21254,
+      10239,
+      915,
+      11362,
+      0,
+      54,
+      0,
+      4218,
+      2185
+    ]
+  },
+  {
+    "id": "aug_cp_101_70c1fd95",
+    "bg_id": "70c1fd95-902e1f4a",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "6c36756d-15d9310b",
+        "pos": [
+          465,
+          318,
+          636,
+          467
+        ],
+        "flip": false,
+        "scale": 0.9,
+        "angle": 3.9
+      }
+    ],
+    "final_px": [
+      199820,
+      19289,
+      311085,
+      13507,
+      0,
+      5193,
+      1864,
+      6036,
+      56985,
+      122,
+      10122,
+      3783,
+      0,
+      114036,
+      0,
+      327,
+      0,
+      14353,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_102_a822c459",
+    "bg_id": "a822c459-20b67e7f",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "5922e4b8-4231f75a",
+        "pos": [
+          712,
+          381,
+          779,
+          470
+        ],
+        "flip": true,
+        "scale": 0.92,
+        "angle": -3.0
+      },
+      {
+        "pool": "rider_bicycle",
+        "donor_id": "0be36567-bee11e9c",
+        "pos": [
+          842,
+          348,
+          863,
+          442
+        ],
+        "flip": false,
+        "scale": 1.07,
+        "angle": -0.4
+      }
+    ],
+    "final_px": [
+      153348,
+      22436,
+      235084,
+      0,
+      0,
+      13197,
+      1948,
+      3795,
+      0,
+      0,
+      26657,
+      15486,
+      1907,
+      19222,
+      0,
+      277137,
+      0,
+      3281,
+      714
+    ]
+  },
+  {
+    "id": "aug_cp_103_1b429a9e",
+    "bg_id": "1b429a9e-40f7d727",
+    "lighting": "day",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "1b082daa-98b669ec",
+        "pos": [
+          139,
+          464,
+          259,
+          562
+        ],
+        "flip": false,
+        "scale": 1.05,
+        "angle": -3.6
+      }
+    ],
+    "final_px": [
+      301764,
+      17519,
+      269528,
+      0,
+      0,
+      13817,
+      0,
+      2520,
+      26348,
+      0,
+      55829,
+      5518,
+      134,
+      20834,
+      0,
+      0,
+      0,
+      4561,
+      0
+    ]
+  },
+  {
+    "id": "aug_cp_104_0c37f221",
+    "bg_id": "0c37f221-e2897443",
+    "lighting": "dusk",
+    "primary_pool": "motorcycle",
+    "pastes": [
+      {
+        "pool": "motorcycle",
+        "donor_id": "85774b5c-8b5d8894",
+        "pos": [
+          930,
+          411,
+          994,
+          533
+        ],
+        "flip": true,
+        "scale": 0.96,
+        "angle": 4.3
+      },
+      {
+        "pool": "traffic_sign",
+        "donor_id": "3a73ecef-83414e9b",
+        "pos": [
+          119,
+          272,
+          143,
+          333
+        ],
+        "flip": true,
+        "scale": 0.93,
+        "angle": -4.7
+      }
+    ],
+    "final_px": [
+      225291,
+      21041,
+      251517,
+      0,
+      0,
+      5981,
+      0,
+      1345,
+      86067,
+      0,
+      91921,
+      3191,
+      3779,
+      29017,
+      0,
+      0,
+      311,
+      5803,
+      5153
+    ]
+  },
+  {
+    "id": "aug_cp_105_71dfad78",
+    "bg_id": "71dfad78-f08054d3",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "71f3dd79-bc3d6197",
+        "pos": [
+          611,
+          367,
+          650,
+          410
+        ],
+        "flip": false,
+        "scale": 1.01,
+        "angle": -3.9
+      }
+    ],
+    "final_px": [
+      289798,
+      3960,
+      116514,
+      4003,
+      4027,
+      5465,
+      3015,
+      709,
+      251921,
+      16654,
+      0,
+      0,
+      0,
+      3850,
+      0,
+      73423,
+      0,
+      0,
+      935
+    ]
+  },
+  {
+    "id": "aug_cp_106_a9aae0f1",
+    "bg_id": "a9aae0f1-f0115e76",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "7c180959-333171a1",
+        "pos": [
+          1206,
+          406,
+          1241,
+          483
+        ],
+        "flip": false,
+        "scale": 0.9,
+        "angle": 2.6
+      }
+    ],
+    "final_px": [
+      276254,
+      17463,
+      326268,
+      0,
+      346,
+      20634,
+      4202,
+      4280,
+      31980,
+      0,
+      171666,
+      7631,
+      0,
+      42482,
+      0,
+      0,
+      0,
+      0,
+      1769
+    ]
+  },
+  {
+    "id": "aug_cp_107_b2b70230",
+    "bg_id": "b2b70230-c43553a9",
+    "lighting": "dusk",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "0c37f221-e2897443",
+        "pos": [
+          914,
+          395,
+          967,
+          456
+        ],
+        "flip": false,
+        "scale": 0.85,
+        "angle": 3.4
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "4924ba96-fa0f0000",
+        "pos": [
+          914,
+          214,
+          927,
+          249
+        ],
+        "flip": true,
+        "scale": 0.86,
+        "angle": -0.8
+      }
+    ],
+    "final_px": [
+      230353,
+      50246,
+      176344,
+      506,
+      6438,
+      8786,
+      2737,
+      5151,
+      116357,
+      230,
+      192763,
+      873,
+      773,
+      76193,
+      0,
+      0,
+      0,
+      0,
+      2158
+    ]
+  },
+  {
+    "id": "aug_cp_108_24a6f8cd",
+    "bg_id": "24a6f8cd-13d40243",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "3dc827e3-f3a359ce",
+        "pos": [
+          389,
+          395,
+          422,
+          483
+        ],
+        "flip": true,
+        "scale": 1.02,
+        "angle": 2.2
+      },
+      {
+        "pool": "truck",
+        "donor_id": "0f80ec3e-7bb4e2f3",
+        "pos": [
+          201,
+          468,
+          426,
+          554
+        ],
+        "flip": false,
+        "scale": 1.06,
+        "angle": -2.0
+      }
+    ],
+    "final_px": [
+      138873,
+      69472,
+      232706,
+      2173,
+      46,
+      13064,
+      0,
+      1420,
+      88107,
+      427,
+      31072,
+      7149,
+      135,
+      139188,
+      11265,
+      0,
+      0,
+      0,
+      1699
+    ]
+  },
+  {
+    "id": "aug_cp_109_7c41cf2d",
+    "bg_id": "7c41cf2d-00000000",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "4bf82654-43f8c0ad",
+        "pos": [
+          1052,
+          282,
+          1088,
+          392
+        ],
+        "flip": false,
+        "scale": 0.94,
+        "angle": 3.0
+      },
+      {
+        "pool": "bus",
+        "donor_id": "a32e85d1-3f06cd9d",
+        "pos": [
+          1093,
+          179,
+          1280,
+          376
+        ],
+        "flip": false,
+        "scale": 1.06,
+        "angle": 0.0
+      }
+    ],
+    "final_px": [
+      230992,
+      21827,
+      227595,
+      0,
+      223,
+      17496,
+      2196,
+      134,
+      18983,
+      201,
+      147793,
+      0,
+      19346,
+      37126,
+      325,
+      21069,
+      0,
+      22521,
+      1893
+    ]
+  },
+  {
+    "id": "aug_cp_110_42e99ff0",
+    "bg_id": "42e99ff0-4e9eae8c",
+    "lighting": "dusk",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "1d981a62-27584b3b",
+        "pos": [
+          603,
+          332,
+          629,
+          391
+        ],
+        "flip": true,
+        "scale": 0.89,
+        "angle": -4.3
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "9242a263-1253a2b5",
+        "pos": [
+          547,
+          196,
+          565,
+          233
+        ],
+        "flip": false,
+        "scale": 1.12,
+        "angle": 0.8
+      }
+    ],
+    "final_px": [
+      150988,
+      38373,
+      18386,
+      11994,
+      0,
+      11563,
+      496,
+      11557,
+      195025,
+      90742,
+      183464,
+      48,
+      0,
+      6004,
+      0,
+      0,
+      0,
+      0,
+      1127
+    ]
+  },
+  {
+    "id": "aug_cp_111_4263d0a4",
+    "bg_id": "4263d0a4-934b86c2",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "6e243794-054d1701",
+        "pos": [
+          394,
+          405,
+          428,
+          532
+        ],
+        "flip": false,
+        "scale": 1.17,
+        "angle": -2.9
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "20c9a2cb-412d3b16",
+        "pos": [
+          274,
+          290,
+          296,
+          315
+        ],
+        "flip": false,
+        "scale": 1.08,
+        "angle": 1.6
+      }
+    ],
+    "final_px": [
+      239119,
+      3815,
+      246646,
+      0,
+      374,
+      2585,
+      547,
+      214,
+      2929,
+      0,
+      30077,
+      530,
+      0,
+      12759,
+      332,
+      191389,
+      0,
+      0,
+      3091
+    ]
+  },
+  {
+    "id": "aug_cp_112_1de6d5ff",
+    "bg_id": "1de6d5ff-8aba6383",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "6db48fb9-5aeece40",
+        "pos": [
+          1004,
+          469,
+          1082,
+          519
+        ],
+        "flip": true,
+        "scale": 0.91,
+        "angle": 2.3
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "6f7e0d86-4bb6ec3b",
+        "pos": [
+          824,
+          287,
+          851,
+          318
+        ],
+        "flip": false,
+        "scale": 0.95,
+        "angle": -0.5
+      }
+    ],
+    "final_px": [
+      281302,
+      9459,
+      238462,
+      3936,
+      28272,
+      31832,
+      11089,
+      1177,
+      98733,
+      728,
+      107056,
+      307,
+      2500,
+      83498,
+      0,
+      0,
+      0,
+      0,
+      6976
+    ]
+  },
+  {
+    "id": "aug_cp_113_a3f4d9d8",
+    "bg_id": "a3f4d9d8-57f49c34",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "317a1020-b46b158b",
+        "pos": [
+          623,
+          323,
+          692,
+          407
+        ],
+        "flip": true,
+        "scale": 1.18,
+        "angle": 3.1
+      }
+    ],
+    "final_px": [
+      223164,
+      104950,
+      235592,
+      0,
+      0,
+      12718,
+      0,
+      4237,
+      52225,
+      0,
+      60469,
+      1049,
+      0,
+      32773,
+      0,
+      1018,
+      0,
+      0,
+      4058
+    ]
+  },
+  {
+    "id": "aug_cp_114_3a570e80",
+    "bg_id": "3a570e80-61d29766",
+    "lighting": "dusk",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "c6b45cee-f5551819",
+        "pos": [
+          757,
+          424,
+          885,
+          484
+        ],
+        "flip": false,
+        "scale": 1.15,
+        "angle": 4.3
+      }
+    ],
+    "final_px": [
+      190059,
+      15790,
+      6285,
+      0,
+      0,
+      2064,
+      0,
+      0,
+      457152,
+      58613,
+      139046,
+      1231,
+      214,
+      0,
+      0,
+      27517,
+      0,
+      0,
+      4372
+    ]
+  },
+  {
+    "id": "aug_cp_115_bcd02ab4",
+    "bg_id": "bcd02ab4-440fd7e6",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "97ebca09-17e21801",
+        "pos": [
+          71,
+          476,
+          117,
+          524
+        ],
+        "flip": false,
+        "scale": 0.86,
+        "angle": 1.9
+      },
+      {
+        "pool": "traffic_light",
+        "donor_id": "734cfd60-5a113b86",
+        "pos": [
+          338,
+          274,
+          362,
+          296
+        ],
+        "flip": true,
+        "scale": 1.05,
+        "angle": 3.5
+      }
+    ],
+    "final_px": [
+      218071,
+      2038,
+      371990,
+      0,
+      0,
+      4123,
+      3184,
+      3145,
+      25625,
+      0,
+      54470,
+      36,
+      0,
+      218548,
+      1965,
+      8767,
+      0,
+      0,
+      1403
+    ]
+  },
+  {
+    "id": "aug_cp_116_41c54d9e",
+    "bg_id": "41c54d9e-f3710001",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "c4353b9c-9d50cbe9",
+        "pos": [
+          597,
+          340,
+          712,
+          396
+        ],
+        "flip": true,
+        "scale": 1.16,
+        "angle": 0.6
+      },
+      {
+        "pool": "truck",
+        "donor_id": "198bdd15-35315137",
+        "pos": [
+          20,
+          292,
+          245,
+          452
+        ],
+        "flip": true,
+        "scale": 1.0,
+        "angle": 3.9
+      }
+    ],
+    "final_px": [
+      129816,
+      6676,
+      246514,
+      0,
+      0,
+      5359,
+      644,
+      2,
+      60723,
+      0,
+      156176,
+      535,
+      0,
+      246098,
+      28789,
+      0,
+      0,
+      720,
+      3955
+    ]
+  },
+  {
+    "id": "aug_cp_117_6e63c6db",
+    "bg_id": "6e63c6db-27bd219a",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "1bc82b26-7f99de31",
+        "pos": [
+          194,
+          341,
+          249,
+          376
+        ],
+        "flip": false,
+        "scale": 1.09,
+        "angle": -3.5
+      }
+    ],
+    "final_px": [
+      109864,
+      84714,
+      49226,
+      210,
+      13866,
+      11394,
+      777,
+      4210,
+      58090,
+      0,
+      353896,
+      1269,
+      0,
+      7919,
+      0,
+      0,
+      620,
+      0,
+      1219
+    ]
+  },
+  {
+    "id": "aug_cp_118_b9443e30",
+    "bg_id": "b9443e30-c9275e4a",
+    "lighting": "dusk",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "a072b32f-67d8ed8b",
+        "pos": [
+          440,
+          344,
+          474,
+          432
+        ],
+        "flip": false,
+        "scale": 1.14,
+        "angle": -2.8
+      }
+    ],
+    "final_px": [
+      254623,
+      30394,
+      216683,
+      845,
+      0,
+      12289,
+      2660,
+      7235,
+      113838,
+      0,
+      45133,
+      711,
+      1116,
+      60092,
+      0,
+      0,
+      0,
+      0,
+      1693
+    ]
+  },
+  {
+    "id": "aug_cp_119_1a0871fc",
+    "bg_id": "1a0871fc-00000000",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "09cdd188-4e98738e",
+        "pos": [
+          327,
+          266,
+          428,
+          475
+        ],
+        "flip": false,
+        "scale": 1.09,
+        "angle": 1.8
+      }
+    ],
+    "final_px": [
+      101627,
+      75961,
+      182523,
+      9323,
+      0,
+      26746,
+      0,
+      413,
+      115388,
+      0,
+      177003,
+      399,
+      0,
+      43881,
+      0,
+      0,
+      0,
+      102297,
+      11089
+    ]
+  },
+  {
+    "id": "aug_cp_120_9dc5f0b3",
+    "bg_id": "9dc5f0b3-7c93d057",
+    "lighting": "day",
+    "primary_pool": "bicycle",
+    "pastes": [
+      {
+        "pool": "bicycle",
+        "donor_id": "6e243794-054d1701",
+        "pos": [
+          1124,
+          468,
+          1155,
+          584
+        ],
+        "flip": true,
+        "scale": 1.07,
+        "angle": -0.8
+      },
+      {
+        "pool": "bus",
+        "donor_id": "af3d1d6b-3c9fe003",
+        "pos": [
+          988,
+          393,
+          1073,
+          453
+        ],
+        "flip": false,
+        "scale": 0.89,
+        "angle": -4.4
+      }
+    ],
+    "final_px": [
+      93254,
+      209826,
+      11658,
+      8160,
+      3088,
+      3294,
+      0,
+      0,
+      372016,
+      13076,
+      43155,
+      33962,
+      0,
+      11531,
+      1210,
+      10199,
+      0,
+      0,
+      2541
+    ]
+  }
+]

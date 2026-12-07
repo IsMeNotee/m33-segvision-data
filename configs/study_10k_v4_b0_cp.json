@@ -1,0 +1,56 @@
+{
+  "project": "M33 · Fine-tune SegFormer-B0 v4 (274 Real + 96 Smart Copy-Paste = 370 · 19/19 >=50 · Soft-Edge Online CP · Full 998 Val)",
+  "model": {
+    "source": "nvidia/segformer-b0-finetuned-cityscapes-1024-1024",
+    "revision": "21b3847fae21ddee674abd31129307b6a1235bd9",
+    "input_size": [448, 768],
+    "device": "auto"
+  },
+  "data": {
+    "bdd10k_root": "data/bdd100k",
+    "tags_csv": "data/metadata/val10k_tags.csv",
+    "locked_val_split": "data/splits/bdd10k_val_locked.json",
+    "student_masks_dir": "data/student_masks",
+    "dev_fraction": 0.2,
+    "student_dev_fraction": 0.15,
+    "seed": 33,
+    "excluded_val_ids": [
+      "80a9e37d-e4548ac1",
+      "9342e334-33d167eb"
+    ]
+  },
+  "training": {
+    "epochs": 34,
+    "patience": 8,
+    "batch_size": 2,
+    "grad_accum_steps": 4,
+    "learning_rate": 4.5e-5,
+    "decode_head_lr_mult": 3.5,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.08,
+    "max_grad_norm": 1.0,
+    "dice_weight": 0.25,
+    "label_smoothing": 0.02,
+    "class_weight_power": 0.0,
+    "class_weight_bounds": [0.65, 2.20],
+    "repeat_factor_threshold": 0.0,
+    "repeat_factor_max": 1.0,
+    "ema_decay": 0.985,
+    "amp": true,
+    "num_workers": 2,
+    "augmentations": {
+      "horizontal_flip": true,
+      "scale_range": [0.78, 1.25],
+      "color_jitter": 0.20,
+      "night_darken_prob": 0.15,
+      "rain_glare_prob": 0.12,
+      "snow_haze_prob": 0.08,
+      "copy_paste_prob": 0.14,
+      "copy_paste_blend": true,
+      "copy_paste_single_instance": true,
+      "copy_paste_rotate_deg": 4.0,
+      "copy_paste_feather": true,
+      "copy_paste_pools": ["train", "rider+bicycle", "rider+motorcycle", "traffic_light"]
+    }
+  }
+}

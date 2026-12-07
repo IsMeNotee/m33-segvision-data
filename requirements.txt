@@ -1,0 +1,16 @@
+# M33 BDD100K Semantic Segmentation — Verified Python Dependencies (Python 3.11)
+# Ghi chú: Cài PyTorch bản CUDA trước (vd cu128):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# Chi tiết phiên bản kiểm chứng xem tại docs/DEPENDENCIES_AND_ENV.md
+
+torch>=2.3.0
+transformers>=4.44.0
+safetensors>=0.4.3
+huggingface-hub>=0.24.0
+numpy>=1.26.0
+pillow>=10.3.0
+opencv-python-headless>=4.9.0
+matplotlib>=3.8.0
+customtkinter>=5.2.2
+darkdetect>=0.8.0
+tqdm>=4.66.0
