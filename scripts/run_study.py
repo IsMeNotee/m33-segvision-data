@@ -107,7 +107,7 @@ def _stratified_student_dev_split(student_rows, dev_fraction, seed):
         dev_rows.extend(train_rows[:need])
         train_rows = train_rows[need:]
 
-    # Synthetic Copy-Paste composites ALWAYS stay strictly inside train_rows (0% train<->dev leakage!)
+    # Composite IDs stay in train. Background and donor overlap require a separate lineage check.
     train_rows.extend(aug_rows)
     return sorted(train_rows, key=lambda r: r["id"]), sorted(dev_rows, key=lambda r: r["id"])
 

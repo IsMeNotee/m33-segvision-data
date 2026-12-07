@@ -14,6 +14,26 @@ Ensemble v5 gộp SegFormer-B5 (0,50), DINOv2-Large UPerNet (0,25) và ConvNeXt-
 
 [JSON baseline](../reports/v5-eval998/baseline.json) · [JSON v5 đơn lượt](../reports/v5-eval998/pilot_student.json) · [JSON v5 MS-TTA](../reports/v5-eval998/pilot_student_tta.json) · [Tổng hợp run](../reports/v5-eval998/summary.json)
 
+## Lịch sử thí nghiệm
+
+| Bản / Backbone | Pool dữ liệu | Train / Dev | Eval | Baseline | Pilot đơn lượt | Pilot MS-TTA |
+|---|---:|---:|---:|---:|---:|---:|
+| v2 · SegFormer-B0 | 100 | 100 / 200¹ | **798** | 45,56% | 49,15% | 51,04% |
+| v3 · SegFormer-B0 | 274 | 233 / 41 | 998 | 45,14% | 51,20% | 53,59% |
+| v3b · SegFormer-B0 | 274 | 233 / 41 | 998 | 45,14% | 52,52% | 55,22% |
+| v4 · SegFormer-B0 | 370 | 329 / 41 | 998 | 45,14% | 52,09% | 54,17% |
+| v4 · SegFormer-B2 | 370 | 329 / 41 | 998 | 52,00% | 59,88% | 60,95% |
+| v5 · ConvNeXt-Base UPerNet | 1.020 | 930 / 90 | 998 | 45,14% | 60,30% | 61,21% |
+| v5 · SegFormer-B5 | 1.020 | 930 / 90 | 998 | 55,51% | 62,51% | 63,74% |
+| v5 · DINOv2-Large UPerNet | 1.020 | 930 / 90 | 998 | 45,14% | 62,85% | 64,22% |
+| v5 · ensemble | 1.020 | 930 / 90 | 998 | 45,14% | **65,07%** | **65,97%** |
+
+¹ Dev của v2 lấy từ BDD100K Val theo giao thức cũ. Từ v3, dev lấy trong pool của nhóm và 998 Val giữ cho đánh giá.
+
+Sổ run giữ baseline theo bản ghi của từng study, nên so chênh lệch phải xem cả backbone. Trên cùng 998 Val, v4 dùng SegFormer-B0 và 96 ảnh ghép đạt thấp hơn v3b ở cả hai chế độ suy luận. Khi đổi sang B2, điểm tăng. Chuỗi này cho thấy việc thêm ảnh ghép tự nó chưa chứng minh được mức tăng tổng.
+
+Đối chứng dùng mask chính thức trong các run từng có: v2 đạt **49,92%** trên 798 ảnh, v3 đạt **51,35%** và v3b **52,13%** trên 998 ảnh. [Sổ 10 run với fingerprint, cấu hình và mIoU](../reports/experiment_registry.csv)
+
 ## Lớp và điều kiện cần chú ý
 
 | Lớp | Baseline IoU | V5 đơn lượt IoU | Chênh |

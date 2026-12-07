@@ -1,5 +1,7 @@
 # Bàn giao huấn luyện v6
 
+V6 đã qua kiểm tra tập tin và còn chờ lượt train đánh giá. Trước khi chọn v6 làm kết quả báo cáo, xem [kiểm định mask ghép cặp](MASK_AUDIT.md) và [các điều kiện nghiệm thu](ACCEPTANCE.md). Lượt chạy dưới đây dùng được để kiểm tra kỹ thuật, ghi log hoặc thực hiện đối chứng.
+
 ## 1. Chuẩn bị dữ liệu
 
 Tải `10K Images` và `Semantic Segmentation Masks` từ [BDD100K](https://bdd-data.berkeley.edu/). Giải nén theo cấu trúc sau.

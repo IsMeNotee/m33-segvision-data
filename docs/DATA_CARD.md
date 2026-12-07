@@ -51,9 +51,11 @@ Một ảnh được tính vào lớp nếu mask có ít nhất một pixel màu
 
 Median tính trên tỷ lệ khớp của từng ảnh. mIoU vùng đã gán tính theo lớp, nên có thể thấp dù đường, trời và nền lớn khớp tốt. Hai mIoU audit ở trên dùng tập ảnh khác nhau. Với v6, audit trên 869 ảnh có nhãn chuẩn cho lớp `train` IoU **0%**. Trong lượt rà soát tiếp theo, ưu tiên xem overlay 23 ảnh thật chứa tàu và những vùng tàu có GT nhưng dự đoán thiếu.
 
+Kiểm định bổ sung dùng **cùng 869 ảnh và 683.240.477 pixel GT hợp lệ** cho cả hai bản. Kết quả toàn bộ GT là **64,12% mIoU v5 → 61,83% v6**. Cách tính, phân tích nhầm nhãn, ảnh trực quan và kết quả theo ID nằm trong [báo cáo kiểm định ghép cặp](MASK_AUDIT.md).
+
 ## Kiểm tra để tiếp tục
 
 - [Manifest v5](../data/v5_manifest.csv) và [manifest v6](../data/v6_manifest.csv) có ID, split nguồn, đường dẫn ảnh, tên mask trong ZIP, SHA-256, kích thước và lớp hiện diện.
 - [Bảng đếm 19 lớp](../reports/class_coverage.csv) và [tổng hợp theo nguồn](../reports/data_summary.json) lấy từ file đóng gói.
-- Hai tập Val bị loại trong thiết lập ban đầu giữ nguyên theo [tập Val khóa](../data/splits/bdd10k_val_locked.json). Fingerprint chuẩn của 998 cặp nằm trong [hướng dẫn train](TRAIN_V6.md).
+- Hai ID Val bị loại trong thiết lập ban đầu giữ nguyên theo [tập Val khóa](../data/splits/bdd10k_val_locked.json). Fingerprint chuẩn của 998 cặp nằm trong [hướng dẫn train](TRAIN_V6.md).
 - Ảnh và nhãn gốc tải từ [BDD100K](https://bdd-data.berkeley.edu/). Ảnh bổ sung, preview và dữ liệu dẫn xuất phục vụ mục đích học tập, kèm [thông báo giấy phép của UC Berkeley](BDD100K-LICENSE.rst).
