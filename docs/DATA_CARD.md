@@ -25,19 +25,33 @@ Mỗi mẫu gồm ảnh đường phố RGB và một mask phân đoạn ngữ n
 
 Mask do AI hỗ trợ gán nhãn. Phần rà soát bằng mắt được ghi nhận trong nhật ký nhóm. Các tệp bàn giao hiện lưu mask cuối, thống kê và log Copy-Paste v5. Mã chạy lại quy trình tạo pseudo-mask đời v5/v6 và nhật ký duyệt từng ảnh v6 chưa có trong gói.
 
-## Độ phủ lớp trong ZIP cuối
+## Độ phủ đủ 19 lớp trong ZIP cuối
 
-Một ảnh được tính vào lớp nếu mask có ít nhất một pixel màu của lớp đó. Đây là số ảnh có lớp, chưa phản ánh diện tích hay độ đúng của vùng nhãn. Các số dưới đây đếm lại từ PNG đóng gói.
+Mỗi ô đếm số ảnh có ít nhất một pixel được gán lớp đó trong ZIP cuối. Một ảnh có thể xuất hiện ở nhiều hàng. Cả v5 và v6 đều có **19/19 lớp đạt ngưỡng 50 ảnh** khi tính chung ảnh thật và ảnh ghép. Số ảnh có lớp chưa phản ánh diện tích hay độ đúng của vùng nhãn.
 
-| Lớp | V5 thật + ghép | V6 thật + ghép |
-|---|---:|---:|
-| train | 29 + 44 = **73** | 23 + 55 = **78** |
-| motorcycle | 243 + 73 = **316** | 283 + 90 = **373** |
-| bus | 321 + 48 = **369** | 355 + 39 = **394** |
-| rider | 308 + 83 = **391** | 335 + 115 = **450** |
-| truck | 388 + 47 = **435** | 528 + 86 = **614** |
-| wall | 348 + 52 = **400** | 498 + 60 = **558** |
-| bicycle | 402 + 85 = **487** | 445 + 98 = **543** |
+| ID · Lớp | V5 ảnh thật | V5 ảnh ghép | V5 tổng | V6 ảnh thật | V6 ảnh ghép | V6 tổng | V6 − V5 |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| 0 · `road` | 900 | 120 | 1.020 | 1.095 | 150 | 1.245 | +225 |
+| 1 · `sidewalk` | 870 | 117 | 987 | 1.067 | 145 | 1.212 | +225 |
+| 2 · `building` | 891 | 119 | 1.010 | 1.086 | 148 | 1.234 | +224 |
+| 3 · `wall` | 348 | 52 | 400 | 498 | 60 | 558 | +158 |
+| 4 · `fence` | 559 | 60 | 619 | 729 | 106 | 835 | +216 |
+| 5 · `pole` | 897 | 120 | 1.017 | 1.089 | 150 | 1.239 | +222 |
+| 6 · `traffic light` | 619 | 83 | 702 | 790 | 108 | 898 | +196 |
+| 7 · `traffic sign` | 838 | 111 | 949 | 1.029 | 141 | 1.170 | +221 |
+| 8 · `vegetation` | 867 | 115 | 982 | 1.065 | 148 | 1.213 | +231 |
+| 9 · `terrain` | 376 | 48 | 424 | 480 | 67 | 547 | +123 |
+| 10 · `sky` | 871 | 117 | 988 | 1.065 | 149 | 1.214 | +226 |
+| 11 · `person` | 731 | 100 | 831 | 860 | 107 | 967 | +136 |
+| 12 · `rider` | 308 | 83 | 391 | 335 | 115 | 450 | +59 |
+| 13 · `car` | 895 | 116 | 1.011 | 1.086 | 149 | 1.235 | +224 |
+| 14 · `truck` | 388 | 47 | 435 | 528 | 86 | 614 | +179 |
+| 15 · `bus` | 321 | 48 | 369 | 355 | 39 | 394 | +25 |
+| 16 · `train` | 29 | 44 | **73** | 23 | 55 | **78** | +5 |
+| 17 · `motorcycle` | 243 | 73 | 316 | 283 | 90 | 373 | +57 |
+| 18 · `bicycle` | 402 | 85 | 487 | 445 | 98 | 543 | +56 |
+
+**Lớp tàu** có 73 ảnh ở v5 và 78 ảnh ở v6. Số ảnh thật giảm từ 29 xuống 23, còn số ảnh ghép tăng từ 44 lên 55. Đây là lý do bảng tách riêng ảnh thật và ảnh ghép. [Tải bảng CSV](../reports/class_coverage.csv)
 
 ## Chất lượng mask AI
 
